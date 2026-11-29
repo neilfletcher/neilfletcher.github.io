@@ -155,15 +155,18 @@
   <!-- SIGHT MARKS -->
   <section id="view-sight-marks" hidden>
     <a class="back" href="#">← Toolkit</a>
-    <h2 style="margin-top:4px">Sight marks</h2>
-    <p class="muted small">Add two or more marks you've shot in, at different distances. The more you add, and the further apart they are, the better the rest will be. Everything is saved on this phone only.</p>
+    <h2 style="margin-top:4px">Sight marks and crawls</h2>
+    <p class="muted small">Add two or more marks you've shot in, at different distances: sight marks for a bow with a sight, or string walking crawls for barebow. The more you add, and the further apart they are, the better the rest will be. Everything is saved on this phone only.</p>
 
     <div class="card no-print">
       <div class="row">
         <label class="f">Bow
           <select id="bow-select" aria-label="Bow"></select>
         </label>
-        <button id="bow-add">New bow</button>
+        <label class="f">Type
+          <select id="bow-type" aria-label="Bow type"><option value="sight">With a sight</option><option value="walk">Barebow, string walking</option></select>
+        </label>
+        <button id="bow-add" style="align-self:flex-end">New bow</button>
         <button id="bow-rename" class="link">Rename</button>
         <button id="bow-delete" class="link danger">Delete</button>
       </div>
@@ -177,8 +180,8 @@
         <label class="f">Units
           <select id="new-unit"><option value="m">metres</option><option value="yd">yards</option></select>
         </label>
-        <label class="f">Sight mark
-          <input type="number" id="new-mark" inputmode="decimal" step="0.01" placeholder="e.g. 4.5">
+        <label class="f"><span id="mark-label">Sight mark</span>
+          <input type="number" id="new-mark" inputmode="decimal" step="0.01" min="0" placeholder="e.g. 4.5">
         </label>
         <button class="primary" id="mark-add" style="align-self:flex-end">Add</button>
       </div>
@@ -186,14 +189,15 @@
     </div>
 
     <div id="chart-area" hidden>
+      <p class="card" id="point-on" style="margin-top:14px" hidden></p>
       <div class="grid2" style="margin-top:14px">
         <div class="card">
           <h3>Metres</h3>
-          <table><thead><tr><th>Distance</th><th class="n">Mark</th><th></th></tr></thead><tbody id="table-m"></tbody></table>
+          <table><thead><tr><th>Distance</th><th class="n mark-head">Mark</th><th></th></tr></thead><tbody id="table-m"></tbody></table>
         </div>
         <div class="card">
           <h3>Yards</h3>
-          <table><thead><tr><th>Distance</th><th class="n">Mark</th><th></th></tr></thead><tbody id="table-yd"></tbody></table>
+          <table><thead><tr><th>Distance</th><th class="n mark-head">Mark</th><th></th></tr></thead><tbody id="table-yd"></tbody></table>
         </div>
       </div>
       <div class="card" style="margin-top:14px">
@@ -205,7 +209,7 @@
         </div>
         <div id="plot" style="margin-top:12px"></div>
       </div>
-      <p class="small muted">Marks between your known ones are worked out from the curve through them. <span class="tag warn">check</span> means it's further from anything you've shot, so shoot it in before relying on it. Bold rows are your own marks. Change anything about the bow (arrows, poundage, tab, string) and the marks will move.</p>
+      <p class="small muted">Marks between your known ones are worked out from the curve through them. <span class="tag warn">check</span> means it's further from anything you've shot, so shoot it in before relying on it. Bold rows are your own marks. Change anything about the bow (arrows, poundage, tab, string) and the marks will move. <span id="walk-help" hidden>For string walking, a crawl of 0 is point on: further than that you can't walk any lower, so aim above the gold or face walk instead.</span></p>
       <div class="row no-print"><button id="print-btn">Print or save as PDF</button></div>
     </div>
     <p class="note" id="need-more">Add at least two marks at different distances to get a full chart.</p>
@@ -318,7 +322,14 @@
     var gap = m < model.min ? model.min - m : m - model.max;
     return gap <= 10 ? 'near' : 'check';
   }
-  var fmtMark = function (v) { return (Math.round(v * 100) / 100).toFixed(2); };
+  var isWalk = function () { return bow().type === 'walk'; };
+  var fmtMark = function (v) { return isWalk() ? (Math.round(v * 10) / 10).toFixed(1) : (Math.round(v * 100) / 100).toFixed(2); };
+  /* String walking: the distance where the crawl reaches 0 is point on. */
+  function pointOn(model) {
+    var prev = model.f(5);
+    for (var x = 5.5; x <= 130; x += 0.5) { var v = model.f(x); if ((prev > 0 && v <= 0) || (prev < 0 && v >= 0)) return x; prev = v; }
+    return null;
+  }
 
   /* ---------- rendering ---------- */
   function renderBows() {
@@ -326,6 +337,12 @@
     sel.replaceChildren.apply(sel, state.bows.map(function (b, i) { var o = new Option(b.name, String(i)); return o; }));
     sel.value = String(state.current);
     $('bow-delete').hidden = state.bows.length < 2;
+    var walk = isWalk();
+    $('bow-type').value = walk ? 'walk' : 'sight';
+    $('mark-label').textContent = walk ? 'Crawl' : 'Sight mark';
+    $('new-mark').placeholder = walk ? 'e.g. 12' : 'e.g. 4.5';
+    document.querySelectorAll('.mark-head').forEach(function (th) { th.textContent = walk ? 'Crawl' : 'Mark'; });
+    $('walk-help').hidden = !walk;
   }
   function renderMarks() {
     var list = $('marks-list'); list.replaceChildren();
@@ -350,9 +367,16 @@
       var isKnown = known[d] != null;
       if (isKnown) tr.className = 'known';
       var td1 = document.createElement('td'); td1.textContent = d + (unit === 'yd' ? ' yd' : ' m');
-      var td2 = document.createElement('td'); td2.className = 'n'; td2.textContent = fmtMark(isKnown ? known[d] : model.f(m));
+      var v = isKnown ? known[d] : model.f(m);
+      var td2 = document.createElement('td'); td2.className = 'n';
       var td3 = document.createElement('td');
-      if (!isKnown && conf !== 'ok') { var s = document.createElement('span'); s.className = 'tag ' + (conf === 'check' ? 'warn' : ''); s.textContent = conf === 'check' ? 'check' : 'estimate'; td3.append(s); }
+      var tag = function (cls, text) { var s = document.createElement('span'); s.className = 'tag ' + cls; s.textContent = text; td3.append(s); };
+      if (isWalk() && !isKnown && v < -0.05) { td2.textContent = 'n/a'; tag('', 'past point on'); }
+      else {
+        td2.textContent = fmtMark(isWalk() ? Math.max(0, v) : v);
+        if (isWalk() && Math.abs(v) <= 0.05) tag('ok', 'point on');
+        else if (!isKnown && conf !== 'ok') tag(conf === 'check' ? 'warn' : '', conf === 'check' ? 'check' : 'estimate');
+      }
       tr.append(td1, td2, td3); tbody.append(tr);
     });
   }
@@ -387,19 +411,31 @@
   function renderAny(model) {
     var d = parseFloat($('any-dist').value), u = $('any-unit').value;
     if (!model || !(d > 0)) { $('any-out').textContent = ''; return; }
-    var m = toM(d, u), c = confidence(m, model);
-    $('any-out').textContent = fmtMark(model.f(m)) + (c === 'check' ? ' (check)' : c === 'near' ? ' (estimate)' : '');
+    var m = toM(d, u), c = confidence(m, model), v = model.f(m);
+    if (isWalk() && v < -0.05) { $('any-out').textContent = 'Past point on'; return; }
+    $('any-out').textContent = fmtMark(isWalk() ? Math.max(0, v) : v) + (c === 'check' ? ' (check)' : c === 'near' ? ' (estimate)' : '');
   }
   var model = null;
   function render() {
     renderBows(); renderMarks();
     model = fit(bow().marks);
     $('chart-area').hidden = !model; $('need-more').hidden = !!model;
+    var po = $('point-on');
+    po.hidden = !(model && isWalk());
+    if (model && isWalk()) {
+      var x = pointOn(model);
+      if (x == null) po.textContent = model.f(100) > 0 ? 'Point on is further than 100 m on these crawls.' : 'Your crawls don\u2019t reach 0, so point on can\u2019t be worked out yet. Add a mark nearer your point on.';
+      else {
+        var c = confidence(x, model);
+        po.textContent = 'Point on: about ' + Math.round(x) + ' m (' + Math.round(x / YD) + ' yd)' + (c === 'check' ? ', but that\u2019s well past your known marks, so check it.' : '.') + ' Further than that, aim off or face walk.';
+      }
+    }
     if (model) { renderTable($('table-m'), STD_M, 'm', model); renderTable($('table-yd'), STD_YD, 'yd', model); renderPlot(model); renderAny(model); }
   }
 
   /* ---------- events ---------- */
   $('bow-select').addEventListener('change', function () { state.current = +this.value; save(); render(); });
+  $('bow-type').addEventListener('change', function () { bow().type = this.value; save(); render(); track('sight_marks_type', { type: this.value }); });
   $('bow-add').addEventListener('click', function () {
     var name = (prompt('Name this bow (for example "Recurve, 34 lb")', 'Bow ' + (state.bows.length + 1)) || '').trim();
     if (!name) return;
@@ -418,7 +454,7 @@
   $('mark-add').addEventListener('click', function () {
     var d = parseFloat($('new-dist').value), u = $('new-unit').value, mark = parseFloat($('new-mark').value), msg = $('mark-msg');
     if (!(d >= 5 && d <= 150)) { msg.textContent = 'Enter a distance between 5 and 150.'; return; }
-    if (!isFinite(mark)) { msg.textContent = 'Enter the sight mark as a number, for example 4.5.'; return; }
+    if (!isFinite(mark)) { msg.textContent = isWalk() ? 'Enter the crawl as a number, for example 12.' : 'Enter the sight mark as a number, for example 4.5.'; return; }
     var arr = bow().marks, same = arr.filter(function (x) { return x.d === d && x.u === u; })[0];
     if (same) same.mark = mark; else arr.push({ d: d, u: u, mark: mark });
     msg.textContent = same ? 'Updated the ' + d + (u === 'yd' ? ' yd' : ' m') + ' mark.' : 'Added.';
