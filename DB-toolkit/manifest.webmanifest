@@ -1,0 +1,14 @@
+{
+  "name": "Duston Bowmen Toolkit",
+  "short_name": "DB Toolkit",
+  "description": "Everything for Duston Bowmen members: joining, sight marks, arrow spine, scores, records, competitions, Range Radio and books.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f6f2",
+  "theme_color": "#1b2fd1",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

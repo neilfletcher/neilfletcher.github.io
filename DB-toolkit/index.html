@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Duston Bowmen Toolkit</title>
+<meta name="description" content="Everything a Duston Bowmen member needs in one place: joining, sight marks, arrow spine, scores, club records, competitions, Range Radio and books.">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1b2fd1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JF54HQGVLT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JF54HQGVLT');
+</script>
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: #f6f6f2; --surface: #ffffff; --surface-2: #eef0fb; --text: #15151a; --muted: #6d6d75; --line: #dcdce3;
+    --brand: #1b2fd1; --brand-ink: #ffffff; --brand-soft: #e6e9fd; --gold: #f2c100;
+    --ok-text: #0b6b1c; --ok-bg: #e5f4e7; --warn-text: #7a5300; --warn-bg: #fcf1d6; --err-text: #b3261e;
+    --shadow: 0 1px 2px rgba(20,20,40,.06), 0 4px 16px rgba(20,20,40,.05);
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0f0f14; --surface: #17171e; --surface-2: #1d1f33; --text: #f3f3f6; --muted: #9a9aa4; --line: #2d2d38;
+      --brand: #8b98ff; --brand-ink: #0f0f14; --brand-soft: #22264a; --ok-text: #6bd07b; --ok-bg: #122a17;
+      --warn-text: #f0bf55; --warn-bg: #2d2412; --err-text: #ff8a80; --shadow: none;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { background: var(--page); color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+  a { color: var(--brand); }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 18px 16px calc(40px + env(safe-area-inset-bottom)); }
+  header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+  header.top img { width: 44px; height: 44px; }
+  h1, h2, h3 { font-family: "Russo One", system-ui, sans-serif; font-weight: 400; letter-spacing: .01em; }
+  h1 { font-size: 26px; margin: 0; line-height: 1.1; }
+  h1 small { display: block; font-family: system-ui, sans-serif; font-size: 14px; color: var(--muted); letter-spacing: 0; }
+  h2 { font-size: 20px; margin: 26px 0 10px; }
+  h3 { font-size: 17px; margin: 0 0 4px; }
+  .back { display: inline-flex; align-items: center; gap: 6px; font-size: 15px; text-decoration: none; margin-bottom: 8px; }
+  .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+  .tile { display: flex; flex-direction: column; gap: 6px; padding: 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); color: var(--text); text-decoration: none; min-height: 118px; }
+  .tile:hover, .tile:focus-visible { border-color: var(--brand); outline: none; }
+  .tile .ico { width: 34px; height: 34px; border-radius: 10px; background: var(--brand-soft); color: var(--brand); display: grid; place-items: center; font-size: 18px; }
+  .tile b { font-family: "Russo One", system-ui, sans-serif; font-weight: 400; font-size: 16px; }
+  .tile span { color: var(--muted); font-size: 13.5px; line-height: 1.35; }
+  .tile.feature { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+  .tile.feature span { color: var(--brand-ink); opacity: .85; }
+  .tile.feature .ico { background: rgba(255,255,255,.18); color: var(--brand-ink); }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; }
+  .muted { color: var(--muted); }
+  .small { font-size: 13.5px; }
+  .note { background: var(--warn-bg); color: var(--warn-text); border-radius: 10px; padding: 10px 12px; font-size: 14px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button, select, input { font: inherit; }
+  button { cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 10px; padding: 9px 14px; min-height: 42px; }
+  button.primary { background: var(--brand); color: var(--brand-ink); border-color: var(--brand); }
+  button.link { border: 0; background: none; color: var(--brand); padding: 6px; min-height: 0; }
+  button.danger { color: var(--err-text); }
+  input, select { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 10px; padding: 9px 10px; min-height: 42px; }
+  input[type=number] { width: 110px; }
+  label.f { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; }
+  td.n, th.n { text-align: right; }
+  tr.known td { font-weight: 600; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 8px; border-radius: 999px; background: var(--surface-2); color: var(--muted); white-space: nowrap; }
+  .tag.ok { background: var(--ok-bg); color: var(--ok-text); }
+  .tag.warn { background: var(--warn-bg); color: var(--warn-text); }
+  .marks-list { display: flex; flex-direction: column; gap: 8px; margin: 10px 0; }
+  .mark-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .books { display: grid; gap: 12px; }
+  .book { display: flex; flex-direction: column; gap: 8px; }
+  .book .links { display: flex; gap: 14px; flex-wrap: wrap; font-size: 15px; }
+  svg text { fill: var(--muted); font-size: 11px; }
+  .install { display: none; }
+  .install.show { display: block; margin-top: 18px; }
+  footer { margin-top: 30px; color: var(--muted); font-size: 13px; }
+  [hidden] { display: none !important; }
+  @media print {
+    header.top, .no-print, footer, .back { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card { box-shadow: none; border: 0; padding: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <img src="icon-192.png" alt="">
+    <h1>Duston Bowmen Toolkit<small>Everything for club members, in one place</small></h1>
+  </header>
+
+  <!-- HOME -->
+  <section id="view-home">
+    <div class="tiles">
+      <a class="tile feature" href="https://neilfletcher.github.io/DB-join/" target="_blank" rel="noopener" data-track="join">
+        <div class="ico" aria-hidden="true">👋</div><b>New to the club</b><span>Just finished the beginners course? Apply, join Archery GB, pay your fee and come and shoot.</span>
+      </a>
+      <a class="tile" href="#sight-marks" data-track="sight_marks">
+        <div class="ico" aria-hidden="true">🎯</div><b>Sight marks</b><span>Enter a few marks you know and get every distance, saved on your phone.</span>
+      </a>
+      <a class="tile" href="https://neilfletcher.github.io/spine-finder/" target="_blank" rel="noopener" data-track="spine_finder">
+        <div class="ico" aria-hidden="true">🏹</div><b>Arrow spine</b><span>Which arrows to buy for your bow, draw weight and draw length.</span>
+      </a>
+      <a class="tile" href="https://neilfletcher.github.io/DB-archery-dashboard/" target="_blank" rel="noopener" data-track="my_scores">
+        <div class="ico" aria-hidden="true">📈</div><b>My scores</b><span>Handicaps, classifications and personal bests from your own score sheet.</span>
+      </a>
+      <a class="tile" href="https://neilfletcher.github.io/DB-club-records/" target="_blank" rel="noopener" data-track="club_records">
+        <div class="ico" aria-hidden="true">🏆</div><b>Club records</b><span>Club records, classifications, handicaps and 252 badges.</span>
+      </a>
+      <a class="tile" href="https://neilfletcher.github.io/archery-comps/" target="_blank" rel="noopener" data-track="comp_finder">
+        <div class="ico" aria-hidden="true">🗓️</div><b>Competitions</b><span>Comps within driving distance of Northampton, with email alerts.</span>
+      </a>
+      <a class="tile" href="https://neilfletcher.github.io/DB-range-radio/" target="_blank" rel="noopener" data-track="range_radio">
+        <div class="ico" aria-hidden="true">🎵</div><b>Range Radio</b><span>Pick the music at practice from your phone.</span>
+      </a>
+      <a class="tile" href="#books" data-track="books">
+        <div class="ico" aria-hidden="true">📚</div><b>Books</b><span>The members' handbook, a beginner-to-competitor guide and a tuning guide.</span>
+      </a>
+      <a class="tile" href="https://neilfletcher.github.io/archery-backstop/" target="_blank" rel="noopener" data-track="backstop">
+        <div class="ico" aria-hidden="true">🔨</div><b>Practise at home</b><span>Build a backstop for a 60cm target: plans, shopping list and costs.</span>
+      </a>
+    </div>
+
+    <h2>The club</h2>
+    <div class="card">
+      <div class="row small">
+        <a href="https://www.duston-bowmen.org.uk/duston-bowmen" target="_blank" rel="noopener">Club website</a> ·
+        <a href="https://www.facebook.com/groups/dustonbowmen" target="_blank" rel="noopener">Facebook group</a> ·
+        <a href="mailto:info@duston-bowmen.org.uk">info@duston-bowmen.org.uk</a>
+      </div>
+    </div>
+
+    <div class="card install no-print" id="install">
+      <h3>Put it on your home screen</h3>
+      <p class="small muted" id="install-text">Open the browser menu and choose "Add to Home screen". It then opens like an app, and the sight marks work offline at the range.</p>
+      <button class="primary" id="install-btn" hidden>Add to home screen</button>
+    </div>
+  </section>
+
+  <!-- SIGHT MARKS -->
+  <section id="view-sight-marks" hidden>
+    <a class="back" href="#">← Toolkit</a>
+    <h2 style="margin-top:4px">Sight marks</h2>
+    <p class="muted small">Add two or more marks you've shot in, at different distances. The more you add, and the further apart they are, the better the rest will be. Everything is saved on this phone only.</p>
+
+    <div class="card no-print">
+      <div class="row">
+        <label class="f">Bow
+          <select id="bow-select" aria-label="Bow"></select>
+        </label>
+        <button id="bow-add">New bow</button>
+        <button id="bow-rename" class="link">Rename</button>
+        <button id="bow-delete" class="link danger">Delete</button>
+      </div>
+
+      <h3 style="margin-top:16px">Marks you know</h3>
+      <div class="marks-list" id="marks-list"></div>
+      <div class="row">
+        <label class="f">Distance
+          <input type="number" id="new-dist" inputmode="decimal" min="5" max="150" step="1" placeholder="e.g. 30">
+        </label>
+        <label class="f">Units
+          <select id="new-unit"><option value="m">metres</option><option value="yd">yards</option></select>
+        </label>
+        <label class="f">Sight mark
+          <input type="number" id="new-mark" inputmode="decimal" step="0.01" placeholder="e.g. 4.5">
+        </label>
+        <button class="primary" id="mark-add" style="align-self:flex-end">Add</button>
+      </div>
+      <p class="small muted" id="mark-msg" role="status"></p>
+    </div>
+
+    <div id="chart-area" hidden>
+      <div class="grid2" style="margin-top:14px">
+        <div class="card">
+          <h3>Metres</h3>
+          <table><thead><tr><th>Distance</th><th class="n">Mark</th><th></th></tr></thead><tbody id="table-m"></tbody></table>
+        </div>
+        <div class="card">
+          <h3>Yards</h3>
+          <table><thead><tr><th>Distance</th><th class="n">Mark</th><th></th></tr></thead><tbody id="table-yd"></tbody></table>
+        </div>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <h3>Any distance</h3>
+        <div class="row">
+          <input type="number" id="any-dist" inputmode="decimal" min="5" max="150" step="1" placeholder="Distance" aria-label="Distance">
+          <select id="any-unit" aria-label="Units"><option value="m">metres</option><option value="yd">yards</option></select>
+          <b id="any-out" style="font-size:20px"></b>
+        </div>
+        <div id="plot" style="margin-top:12px"></div>
+      </div>
+      <p class="small muted">Marks between your known ones are worked out from the curve through them. <span class="tag warn">check</span> means it's further from anything you've shot, so shoot it in before relying on it. Bold rows are your own marks. Change anything about the bow (arrows, poundage, tab, string) and the marks will move.</p>
+      <div class="row no-print"><button id="print-btn">Print or save as PDF</button></div>
+    </div>
+    <p class="note" id="need-more">Add at least two marks at different distances to get a full chart.</p>
+  </section>
+
+  <!-- BOOKS -->
+  <section id="view-books" hidden>
+    <a class="back" href="#">← Toolkit</a>
+    <h2 style="margin-top:4px">Books</h2>
+    <div class="books">
+      <div class="card book">
+        <h3>Duston Bowmen New Members' Handbook</h3>
+        <p class="small muted" style="margin:0">Everything a new member needs to know about the club, the ranges and getting started after the beginners course.</p>
+        <div class="links"><a href="https://www.amazon.co.uk/s?k=Duston+Bowmen+New+Members+Handbook" target="_blank" rel="noopener" data-track="book_handbook">Find it on Amazon →</a></div>
+      </div>
+      <div class="card book">
+        <h3>The Archer's Way</h3>
+        <p class="small muted" style="margin:0">From beginner to competitor and everything in between: equipment, technique and how to progress.</p>
+        <div class="links"><a href="https://www.amazon.co.uk/dp/B0GXQTLN4Y" target="_blank" rel="noopener" data-track="book_archers_way">View on Amazon →</a></div>
+      </div>
+      <div class="card book">
+        <h3>The Archery Tuning Compendium</h3>
+        <p class="small muted" style="margin:0">Getting your bow and arrows working together: brace height, tiller, centre shot, button and bare shaft tuning.</p>
+        <div class="links">
+          <a href="https://www.amazon.co.uk/dp/B0HP8KK229" target="_blank" rel="noopener" data-track="book_tuning_pb">Paperback →</a>
+          <a href="https://www.amazon.co.uk/dp/B0HP89P2DZ" target="_blank" rel="noopener" data-track="book_tuning_hb">Hardback →</a>
+          <a href="https://www.amazon.co.uk/dp/B0HP8CD1J7" target="_blank" rel="noopener" data-track="book_tuning_kindle">Kindle →</a>
+        </div>
+      </div>
+    </div>
+    <p class="small muted">Written by a club member, Neil Fletcher.</p>
+  </section>
+
+  <footer>Duston Bowmen, a club since 1954. Made by a club member.</footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var YD = 0.9144;
+  var STD_M = [10, 15, 18, 20, 25, 30, 40, 50, 60, 70, 90];
+  var STD_YD = [10, 15, 20, 25, 30, 40, 50, 60, 80, 100];
+  var KEY = 'db-toolkit-sightmarks-v1';
+  var $ = function (id) { return document.getElementById(id); };
+  var track = function (name, params) { try { gtag('event', name, params || {}); } catch (e) {} };
+
+  /* ---------- views ---------- */
+  function show() {
+    var h = (location.hash || '#').slice(1);
+    var view = h === 'sight-marks' || h === 'books' ? h : 'home';
+    ['home', 'sight-marks', 'books'].forEach(function (v) { $('view-' + v).hidden = v !== view; });
+    if (view === 'sight-marks') render();
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener('hashchange', show);
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('[data-track]');
+    if (a) track('toolkit_open', { tool: a.getAttribute('data-track') });
+  });
+
+  /* ---------- storage ---------- */
+  function load() {
+    try { var s = JSON.parse(localStorage.getItem(KEY)); if (s && Array.isArray(s.bows)) return s; } catch (e) {}
+    return { current: 0, bows: [{ name: 'My bow', marks: [] }] };
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+  var state = load();
+  if (!state.bows.length) state.bows.push({ name: 'My bow', marks: [] });
+  if (state.current >= state.bows.length) state.current = 0;
+  var bow = function () { return state.bows[state.current]; };
+
+  /* ---------- maths ----------
+     Fit mark against distance in metres: a straight line through two marks,
+     a gentle curve (least-squares quadratic) through three or more. If the curve
+     would turn back on itself across 5 to 100 m, a straight line is used instead. */
+  function toM(d, u) { return u === 'yd' ? d * YD : d; }
+  function fit(points) {
+    var pts = points.map(function (p) { return [toM(p.d, p.u), p.mark]; });
+    var xs = {}; pts.forEach(function (p) { xs[p[0].toFixed(2)] = 1; });
+    if (Object.keys(xs).length < 2) return null;
+    function solve(A, b) {
+      var n = b.length, M = A.map(function (r, i) { return r.concat([b[i]]); });
+      for (var i = 0; i < n; i++) {
+        var p = i; for (var r = i + 1; r < n; r++) if (Math.abs(M[r][i]) > Math.abs(M[p][i])) p = r;
+        var t = M[i]; M[i] = M[p]; M[p] = t;
+        if (Math.abs(M[i][i]) < 1e-12) return null;
+        for (var r2 = 0; r2 < n; r2++) if (r2 !== i) { var f = M[r2][i] / M[i][i]; for (var c = i; c <= n; c++) M[r2][c] -= f * M[i][c]; }
+      }
+      return M.map(function (r, i) { return r[n] / r[i]; });
+    }
+    function ls(deg) {
+      var n = deg + 1, A = [], b = [];
+      for (var i = 0; i < n; i++) { A.push([]); for (var j = 0; j < n; j++) A[i].push(pts.reduce(function (s, p) { return s + Math.pow(p[0], i + j); }, 0)); b.push(pts.reduce(function (s, p) { return s + p[1] * Math.pow(p[0], i); }, 0)); }
+      return solve(A, b);
+    }
+    var lin = ls(1);
+    var co = Object.keys(xs).length >= 3 ? ls(2) : null;
+    if (co) {
+      var slope = function (x) { return co[1] + 2 * co[2] * x; };
+      if (slope(5) * slope(100) < 0) co = null;
+    }
+    var c = co || lin;
+    if (!c) return null;
+    var f = function (x) { return c.reduce(function (s, k, i) { return s + k * Math.pow(x, i); }, 0); };
+    var dm = pts.map(function (p) { return p[0]; });
+    return { f: f, min: Math.min.apply(null, dm), max: Math.max.apply(null, dm), kind: co ? 'curve' : 'line', pts: pts };
+  }
+  function confidence(m, model) {
+    if (m >= model.min - 0.5 && m <= model.max + 0.5) return 'ok';
+    var gap = m < model.min ? model.min - m : m - model.max;
+    return gap <= 10 ? 'near' : 'check';
+  }
+  var fmtMark = function (v) { return (Math.round(v * 100) / 100).toFixed(2); };
+
+  /* ---------- rendering ---------- */
+  function renderBows() {
+    var sel = $('bow-select');
+    sel.replaceChildren.apply(sel, state.bows.map(function (b, i) { var o = new Option(b.name, String(i)); return o; }));
+    sel.value = String(state.current);
+    $('bow-delete').hidden = state.bows.length < 2;
+  }
+  function renderMarks() {
+    var list = $('marks-list'); list.replaceChildren();
+    var marks = bow().marks.slice().sort(function (a, b) { return toM(a.d, a.u) - toM(b.d, b.u); });
+    if (!marks.length) { var p = document.createElement('p'); p.className = 'small muted'; p.textContent = 'No marks yet for this bow.'; list.append(p); }
+    marks.forEach(function (mk) {
+      var row = document.createElement('div'); row.className = 'mark-row';
+      var t = document.createElement('span'); t.textContent = mk.d + (mk.u === 'yd' ? ' yd' : ' m') + ': ';
+      var b = document.createElement('b'); b.textContent = fmtMark(mk.mark);
+      var del = document.createElement('button'); del.className = 'link danger'; del.textContent = 'Remove';
+      del.setAttribute('aria-label', 'Remove the ' + mk.d + (mk.u === 'yd' ? ' yard' : ' metre') + ' mark');
+      del.addEventListener('click', function () { var arr = bow().marks; arr.splice(arr.indexOf(mk), 1); save(); render(); });
+      row.append(t, b, del); list.append(row);
+    });
+  }
+  function renderTable(tbody, dists, unit, model) {
+    tbody.replaceChildren();
+    var known = {}; bow().marks.forEach(function (mk) { if (mk.u === unit) known[mk.d] = mk.mark; });
+    dists.forEach(function (d) {
+      var m = toM(d, unit), tr = document.createElement('tr');
+      var conf = confidence(m, model);
+      var isKnown = known[d] != null;
+      if (isKnown) tr.className = 'known';
+      var td1 = document.createElement('td'); td1.textContent = d + (unit === 'yd' ? ' yd' : ' m');
+      var td2 = document.createElement('td'); td2.className = 'n'; td2.textContent = fmtMark(isKnown ? known[d] : model.f(m));
+      var td3 = document.createElement('td');
+      if (!isKnown && conf !== 'ok') { var s = document.createElement('span'); s.className = 'tag ' + (conf === 'check' ? 'warn' : ''); s.textContent = conf === 'check' ? 'check' : 'estimate'; td3.append(s); }
+      tr.append(td1, td2, td3); tbody.append(tr);
+    });
+  }
+  function renderPlot(model) {
+    var el = $('plot'), W = Math.max(280, el.clientWidth || 600), H = 180, ml = 44, mr = 10, mt = 10, mb = 24;
+    var x0 = 5, x1 = 100, ys = [];
+    for (var x = x0; x <= x1; x += 1) ys.push(model.f(x));
+    model.pts.forEach(function (p) { ys.push(p[1]); });
+    var y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys); if (y1 - y0 < 1e-6) { y0 -= 1; y1 += 1; }
+    var sx = function (v) { return ml + (v - x0) / (x1 - x0) * (W - ml - mr); };
+    var sy = function (v) { return mt + (1 - (v - y0) / (y1 - y0)) * (H - mt - mb); };
+    var ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('width', W); svg.setAttribute('height', H); svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'Sight mark against distance in metres, with your marks as dots');
+    var mk = function (tag, attrs, text) { var e = document.createElementNS(ns, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; svg.appendChild(e); return e; };
+    [10, 30, 50, 70, 90].forEach(function (v) { mk('line', { x1: sx(v), x2: sx(v), y1: mt, y2: H - mb, stroke: 'currentColor', 'stroke-opacity': '.12' }); mk('text', { x: sx(v), y: H - 6, 'text-anchor': 'middle' }, v + ' m'); });
+    [y0, (y0 + y1) / 2, y1].forEach(function (v) { mk('text', { x: ml - 6, y: sy(v) + 4, 'text-anchor': 'end' }, fmtMark(v)); });
+    var dIn = '', dOut1 = '', dOut2 = '';
+    for (var xx = x0; xx <= x1; xx += 1) {
+      var pt = sx(xx).toFixed(1) + ',' + sy(model.f(xx)).toFixed(1);
+      if (xx < model.min) dOut1 += (dOut1 ? ' L' : 'M') + pt;
+      else if (xx > model.max) dOut2 += (dOut2 ? ' L' : 'M') + pt;
+      else dIn += (dIn ? ' L' : 'M') + pt;
+    }
+    var brand = getComputedStyle(document.documentElement).getPropertyValue('--brand').trim() || '#1b2fd1';
+    if (dOut1) mk('path', { d: dOut1, fill: 'none', stroke: brand, 'stroke-width': 2, 'stroke-dasharray': '4 4', 'stroke-opacity': '.6' });
+    if (dOut2) mk('path', { d: dOut2, fill: 'none', stroke: brand, 'stroke-width': 2, 'stroke-dasharray': '4 4', 'stroke-opacity': '.6' });
+    if (dIn) mk('path', { d: dIn, fill: 'none', stroke: brand, 'stroke-width': 2.5 });
+    model.pts.forEach(function (p) { mk('circle', { cx: sx(p[0]), cy: sy(p[1]), r: 5, fill: '#f2c100', stroke: brand, 'stroke-width': 1.5 }); });
+    el.replaceChildren(svg);
+  }
+  function renderAny(model) {
+    var d = parseFloat($('any-dist').value), u = $('any-unit').value;
+    if (!model || !(d > 0)) { $('any-out').textContent = ''; return; }
+    var m = toM(d, u), c = confidence(m, model);
+    $('any-out').textContent = fmtMark(model.f(m)) + (c === 'check' ? ' (check)' : c === 'near' ? ' (estimate)' : '');
+  }
+  var model = null;
+  function render() {
+    renderBows(); renderMarks();
+    model = fit(bow().marks);
+    $('chart-area').hidden = !model; $('need-more').hidden = !!model;
+    if (model) { renderTable($('table-m'), STD_M, 'm', model); renderTable($('table-yd'), STD_YD, 'yd', model); renderPlot(model); renderAny(model); }
+  }
+
+  /* ---------- events ---------- */
+  $('bow-select').addEventListener('change', function () { state.current = +this.value; save(); render(); });
+  $('bow-add').addEventListener('click', function () {
+    var name = (prompt('Name this bow (for example "Recurve, 34 lb")', 'Bow ' + (state.bows.length + 1)) || '').trim();
+    if (!name) return;
+    state.bows.push({ name: name.slice(0, 40), marks: [] }); state.current = state.bows.length - 1; save(); render();
+    track('sight_marks_new_bow');
+  });
+  $('bow-rename').addEventListener('click', function () {
+    var name = (prompt('New name for this bow', bow().name) || '').trim();
+    if (name) { bow().name = name.slice(0, 40); save(); render(); }
+  });
+  $('bow-delete').addEventListener('click', function () {
+    if (state.bows.length < 2) return;
+    if (!confirm('Delete "' + bow().name + '" and all its marks?')) return;
+    state.bows.splice(state.current, 1); state.current = 0; save(); render();
+  });
+  $('mark-add').addEventListener('click', function () {
+    var d = parseFloat($('new-dist').value), u = $('new-unit').value, mark = parseFloat($('new-mark').value), msg = $('mark-msg');
+    if (!(d >= 5 && d <= 150)) { msg.textContent = 'Enter a distance between 5 and 150.'; return; }
+    if (!isFinite(mark)) { msg.textContent = 'Enter the sight mark as a number, for example 4.5.'; return; }
+    var arr = bow().marks, same = arr.filter(function (x) { return x.d === d && x.u === u; })[0];
+    if (same) same.mark = mark; else arr.push({ d: d, u: u, mark: mark });
+    msg.textContent = same ? 'Updated the ' + d + (u === 'yd' ? ' yd' : ' m') + ' mark.' : 'Added.';
+    $('new-dist').value = ''; $('new-mark').value = ''; $('new-dist').focus();
+    save(); render(); track('sight_marks_add', { marks: arr.length });
+  });
+  ['new-dist', 'new-mark'].forEach(function (id) { $(id).addEventListener('keydown', function (e) { if (e.key === 'Enter') $('mark-add').click(); }); });
+  $('any-dist').addEventListener('input', function () { renderAny(model); });
+  $('any-unit').addEventListener('change', function () { renderAny(model); });
+  $('print-btn').addEventListener('click', function () { window.print(); });
+  var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { if (model && !$('view-sight-marks').hidden) renderPlot(model); }, 150); });
+
+  /* ---------- install ---------- */
+  var standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+  if (!standalone) $('install').classList.add('show');
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent)) $('install-text').textContent = 'In Safari, tap the Share button, then "Add to Home Screen". It then opens like an app, and the sight marks work offline at the range.';
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; $('install-btn').hidden = false; });
+  $('install-btn').addEventListener('click', function () { if (!deferred) return; deferred.prompt(); deferred.userChoice.then(function (c) { track('toolkit_install', { outcome: c.outcome }); deferred = null; $('install-btn').hidden = true; }); });
+  if ('serviceWorker' in navigator) window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+
+  show();
+})();
+</script>
+</body>
+</html>
