@@ -1,6 +1,6 @@
 // Offline support for the Duston Bowmen Toolkit: the page, its icons and the
 // sight marks (kept in localStorage) work at the range without a signal.
-const CACHE = "db-toolkit-v2";
+const CACHE = "db-toolkit-v3";
 const PREFIX = "db-toolkit-"; // only this site's caches: other sites share neilfletcher.github.io
 const SHELL = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 

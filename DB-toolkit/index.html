@@ -282,40 +282,32 @@
   var bow = function () { return state.bows[state.current]; };
 
   /* ---------- maths ----------
-     Fit mark against distance in metres: a straight line through two marks,
-     a gentle curve (least-squares quadratic) through three or more. If the curve
-     would turn back on itself across 5 to 100 m, a straight line is used instead. */
+     The chart goes exactly through every mark you've entered. Between marks it
+     uses a smooth curve that can't bulge past them or turn back on itself
+     (monotone cubic, Fritsch-Carlson). Beyond your shortest and longest marks
+     it carries on in a straight line at the slope of the nearest pair. */
   function toM(d, u) { return u === 'yd' ? d * YD : d; }
   function fit(points) {
-    var pts = points.map(function (p) { return [toM(p.d, p.u), p.mark]; });
-    var xs = {}; pts.forEach(function (p) { xs[p[0].toFixed(2)] = 1; });
-    if (Object.keys(xs).length < 2) return null;
-    function solve(A, b) {
-      var n = b.length, M = A.map(function (r, i) { return r.concat([b[i]]); });
-      for (var i = 0; i < n; i++) {
-        var p = i; for (var r = i + 1; r < n; r++) if (Math.abs(M[r][i]) > Math.abs(M[p][i])) p = r;
-        var t = M[i]; M[i] = M[p]; M[p] = t;
-        if (Math.abs(M[i][i]) < 1e-12) return null;
-        for (var r2 = 0; r2 < n; r2++) if (r2 !== i) { var f = M[r2][i] / M[i][i]; for (var c = i; c <= n; c++) M[r2][c] -= f * M[i][c]; }
-      }
-      return M.map(function (r, i) { return r[n] / r[i]; });
+    var by = {};
+    points.forEach(function (p) { var x = Math.round(toM(p.d, p.u) * 100) / 100; (by[x] = by[x] || []).push(p.mark); });
+    var xs = Object.keys(by).map(Number).sort(function (a, b) { return a - b; });
+    if (xs.length < 2) return null;
+    var ys = xs.map(function (x) { var v = by[x]; return v.reduce(function (t, k) { return t + k; }, 0) / v.length; });
+    var n = xs.length, h = [], d = [], m = new Array(n);
+    for (var i = 0; i < n - 1; i++) { h.push(xs[i + 1] - xs[i]); d.push((ys[i + 1] - ys[i]) / h[i]); }
+    m[0] = d[0]; m[n - 1] = d[n - 2];
+    for (var j = 1; j < n - 1; j++) {
+      if (d[j - 1] * d[j] <= 0) m[j] = 0;
+      else { var w1 = 2 * h[j] + h[j - 1], w2 = h[j] + 2 * h[j - 1]; m[j] = (w1 + w2) / (w1 / d[j - 1] + w2 / d[j]); }
     }
-    function ls(deg) {
-      var n = deg + 1, A = [], b = [];
-      for (var i = 0; i < n; i++) { A.push([]); for (var j = 0; j < n; j++) A[i].push(pts.reduce(function (s, p) { return s + Math.pow(p[0], i + j); }, 0)); b.push(pts.reduce(function (s, p) { return s + p[1] * Math.pow(p[0], i); }, 0)); }
-      return solve(A, b);
-    }
-    var lin = ls(1);
-    var co = Object.keys(xs).length >= 3 ? ls(2) : null;
-    if (co) {
-      var slope = function (x) { return co[1] + 2 * co[2] * x; };
-      if (slope(5) * slope(100) < 0) co = null;
-    }
-    var c = co || lin;
-    if (!c) return null;
-    var f = function (x) { return c.reduce(function (s, k, i) { return s + k * Math.pow(x, i); }, 0); };
-    var dm = pts.map(function (p) { return p[0]; });
-    return { f: f, min: Math.min.apply(null, dm), max: Math.max.apply(null, dm), kind: co ? 'curve' : 'line', pts: pts };
+    var f = function (x) {
+      if (x <= xs[0]) return ys[0] + d[0] * (x - xs[0]);
+      if (x >= xs[n - 1]) return ys[n - 1] + d[n - 2] * (x - xs[n - 1]);
+      var k = 0; while (x > xs[k + 1]) k++;
+      var t = (x - xs[k]) / h[k], t2 = t * t, t3 = t2 * t;
+      return (2 * t3 - 3 * t2 + 1) * ys[k] + (t3 - 2 * t2 + t) * h[k] * m[k] + (-2 * t3 + 3 * t2) * ys[k + 1] + (t3 - t2) * h[k] * m[k + 1];
+    };
+    return { f: f, min: xs[0], max: xs[n - 1], kind: 'smooth', pts: xs.map(function (x, i) { return [x, ys[i]]; }) };
   }
   function confidence(m, model) {
     if (m >= model.min - 0.5 && m <= model.max + 0.5) return 'ok';
