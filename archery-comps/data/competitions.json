@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "home": {
       "name": "Northampton",
       "lat": 52.2405,
@@ -644,6 +644,30 @@
       "notes": ""
     },
     {
+      "id": "llandaff-santa-shoot-202612",
+      "name": "Llandaff City Bowmen Santa Shoot",
+      "host": "Llandaff City Bowmen",
+      "date": "2026-12-13",
+      "venue": "Llandaff City Bowmen's ground, near Castle Hill",
+      "town": "Cardiff",
+      "county": "South Glamorgan",
+      "lat": 51.495,
+      "lng": -3.22,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Worcester"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-19mfeyd2boh/llandaff-city-bowmen-santa-shoot/",
+      "source": "HL Outdoors diary",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "driveMins": 150
+    },
+    {
       "id": "whitefriars-bowmen-nfas-xmas-shoot-2-x-16-3ds-202612",
       "name": "NFAS Xmas Shoot (2 x 16 3Ds)",
       "host": "Whitefriars Bowmen",
@@ -672,23 +696,23 @@
       "name": "SLA Rings Series Part 2",
       "host": "South Leeds Archers",
       "date": "2026-12-13",
-      "venue": "SLA Archery Centre",
-      "town": "Leeds",
+      "venue": "SLA Indoor Range, WF12 9QT",
+      "town": "Dewsbury",
       "county": "West Yorkshire",
-      "lat": 53.75,
-      "lng": -1.55,
-      "driveMins": 145,
+      "lat": 53.665,
+      "lng": -1.62,
+      "driveMins": 140,
       "environment": "indoor",
       "discipline": "Target",
       "rounds": [
-        "Portsmouth"
+        "Worcester"
       ],
       "status": "",
       "eligibility": "",
       "url": "https://www.hl-outdoors.co.uk/event/ses-04e9qmutl7v/5th-sla-rings-series-part-2/",
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
-      "notes": ""
+      "notes": "Part 2 of the Rings Series: \"The Two Target Faces\". Sessions at 9am, 12 noon and 3pm."
     },
     {
       "id": "bowmen-of-warfield-robin-traditional-202612",
@@ -1349,23 +1373,23 @@
       "name": "SLA Rings Series Part 3",
       "host": "South Leeds Archers",
       "date": "2027-01-17",
-      "venue": "SLA Archery Centre",
-      "town": "Leeds",
+      "venue": "SLA Indoor Range, WF12 9QT",
+      "town": "Dewsbury",
       "county": "West Yorkshire",
-      "lat": 53.75,
-      "lng": -1.55,
-      "driveMins": 145,
+      "lat": 53.665,
+      "lng": -1.62,
+      "driveMins": 140,
       "environment": "indoor",
       "discipline": "Target",
       "rounds": [
-        "Portsmouth"
+        "WA 18m"
       ],
       "status": "",
       "eligibility": "",
       "url": "https://www.hl-outdoors.co.uk/event/ses-0p0fkbficst/5th-sla-rings-series-part-3/",
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
-      "notes": ""
+      "notes": "Part 3 of the Rings Series: \"The Hobbit\". Sessions at 9am, 12 noon and 3pm."
     },
     {
       "id": "staffordshire-indoor-county-champs-202701",
@@ -1764,30 +1788,6 @@
       "notes": ""
     },
     {
-      "id": "south-leeds-archers-south-leeds-archers-barebow-on-202701",
-      "name": "South Leeds Archers Barebow-only WA18 and H2H",
-      "host": "South Leeds Archers",
-      "date": "2027-01-31",
-      "venue": "SLA Archery Centre",
-      "town": "Leeds",
-      "county": "West Yorkshire",
-      "lat": 53.75,
-      "lng": -1.55,
-      "driveMins": 145,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "WA 18m",
-        "Head to head"
-      ],
-      "status": "",
-      "eligibility": "Barebow only",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-0bbwmwj0vfi/south-leeds-archers-5th-barebow-only-wa18-and-h2h/",
-      "source": "HL Outdoors diary",
-      "added": "2026-11-26",
-      "notes": "The diary also lists 7 February. Check the date."
-    },
-    {
       "id": "cheshire-county-bowmen-chester-indoor-individual-a-202702",
       "name": "Chester Indoor Individual and Team Portsmouth",
       "host": "Cheshire County Bowmen",
@@ -1952,6 +1952,53 @@
       "notes": ""
     },
     {
+      "id": "dpa-inclusion-series-event-2-202702",
+      "name": "Inclusion Series 2026-27 Event 2",
+      "host": "Deer Park Archers",
+      "date": "2027-02-07",
+      "venue": "Balcarras School Sports Centre",
+      "town": "Cheltenham",
+      "county": "Gloucestershire",
+      "lat": 51.888,
+      "lng": -2.043,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Portsmouth"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0jtf4t7fr5i/deer-park-archers-inclusion-series-26-27-event-2-session-1-09-00/",
+      "source": "HL Outdoors diary",
+      "notes": "Single or three-spot 60cm face. Sessions at 09:00, 11:45 and 14:00, entered separately.",
+      "status": "",
+      "eligibility": "",
+      "added": "2026-12-06",
+      "driveMins": 85
+    },
+    {
+      "id": "llandaff-portsmouth-202702",
+      "name": "Llandaff City Bowmen Portsmouth Tournament",
+      "host": "Llandaff City Bowmen",
+      "date": "2027-02-07",
+      "venue": "Near Castle Hill, Llandaff",
+      "town": "Cardiff",
+      "county": "South Glamorgan",
+      "lat": 51.495,
+      "lng": -3.22,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Portsmouth"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0ok3vu427h4/llandaff-city-bowmen-portsmouth-tournament/",
+      "source": "HL Outdoors diary",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "driveMins": 150
+    },
+    {
       "id": "nottinghamshire-archery-society-nottinghamshire-in-202702",
       "name": "Nottinghamshire Indoor Championships and Open Portsmouth",
       "host": "Nottinghamshire Archery Society",
@@ -1997,6 +2044,30 @@
       "added": "2026-11-29",
       "notes": "Enter by email to the club (address on the listing).",
       "approxLocation": true
+    },
+    {
+      "id": "south-leeds-archers-south-leeds-archers-barebow-on-202701",
+      "name": "South Leeds Archers Barebow-only WA18 and H2H",
+      "host": "South Leeds Archers",
+      "date": "2027-02-07",
+      "venue": "SLA Indoor Range, WF12 9QT",
+      "town": "Dewsbury",
+      "county": "West Yorkshire",
+      "lat": 53.665,
+      "lng": -1.62,
+      "driveMins": 140,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "WA 18m",
+        "Head to head"
+      ],
+      "status": "",
+      "eligibility": "Barebow only",
+      "url": "https://www.tickettailor.com/events/southleedsarcherstournaments/2334383",
+      "source": "HL Outdoors diary",
+      "added": "2026-11-26",
+      "notes": "Sold out, waiting list open. Qualification at 9:30am and 12 noon, then head to heads."
     },
     {
       "id": "targetcraft-annual-worcester-2027",
@@ -2109,11 +2180,11 @@
         "Portsmouth"
       ],
       "status": "UKRS",
-      "eligibility": "",
+      "eligibility": "Shropshire county members only",
       "url": "https://www.hl-outdoors.co.uk/event/ses-0puvnmd5ujf/shropshire-county-indoor-champs-ukrs-portsmouth/",
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
-      "notes": ""
+      "notes": "Closed county championships."
     },
     {
       "id": "tockington-archers-tockington-indoor-open-202702",
@@ -2137,6 +2208,31 @@
       "source": "HL Outdoors diary; Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "york-archers-yorkshire-combined-202702",
+      "name": "York Archers Yorkshire Combined 2027",
+      "host": "York Archers",
+      "date": "2027-02-13",
+      "venue": "Sandburn Hall",
+      "town": "York",
+      "county": "North Yorkshire",
+      "lat": 53.99,
+      "lng": -0.99,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Portsmouth",
+        "Worcester"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0jg7iwm9dig/york-archers-yorkshire-combined-2027/",
+      "source": "HL Outdoors diary",
+      "notes": "Portsmouth in the morning, Worcester in the afternoon.",
+      "status": "",
+      "eligibility": "",
+      "added": "2026-12-06",
+      "driveMins": 165
     },
     {
       "id": "audco-wrs-wa18-202702",
@@ -2208,6 +2304,31 @@
       "added": "2026-11-26",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "bowbrook-fundraiser-series-202702",
+      "name": "Bowbrook Fundraiser Series: Bray I, Worcester and Vegas",
+      "host": "Bowbrook Archers",
+      "date": "2027-02-20",
+      "venue": "Bowbrook Archers, Withington",
+      "town": "Shrewsbury",
+      "county": "Shropshire",
+      "lat": 52.72,
+      "lng": -2.62,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Bray I",
+        "Worcester",
+        "Vegas"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-2extt7xnar0/bowbrook-fundraiser-series-bray-i-worcester-and-vegas/",
+      "source": "HL Outdoors diary",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "driveMins": 110
     },
     {
       "id": "hampshire-archery-association-hampshire-indoor-cha-202702",
@@ -2608,6 +2729,30 @@
       "notes": ""
     },
     {
+      "id": "lancs-league-seedfield-202702",
+      "name": "Lancashire League shoot at Seedfield",
+      "date": "2027-02-28",
+      "rounds": [
+        "3D"
+      ],
+      "notes": "8 pounds, no booking needed.",
+      "host": "Seedfield Archers",
+      "venue": "Seedfield, Bury",
+      "town": "Bury",
+      "county": "Greater Manchester",
+      "lat": 53.6,
+      "lng": -2.29,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 150
+    },
+    {
       "id": "university-of-warwick-archery-club-university-of-w-202702",
       "name": "University of Warwick Indoor WA25",
       "host": "University of Warwick Archery Club",
@@ -2653,6 +2798,29 @@
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "wymondham-spring-wa18-202703",
+      "name": "Wymondham Archers Spring WA18m",
+      "host": "Wymondham Archers",
+      "date": "2027-03-06",
+      "venue": "Royal Norfolk Showground",
+      "town": "Norwich",
+      "county": "Norfolk",
+      "lat": 52.664,
+      "lng": 1.197,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "WA 18m"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1v893jr7qtr/wymondham-archers-spring-wa18m/",
+      "source": "HL Outdoors diary",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "driveMins": 130
     },
     {
       "id": "friskney-bowmen-friskney-bowmen-winter-indoor-seri-202703",
@@ -2705,12 +2873,12 @@
       "name": "NFAS Shoot",
       "host": "Centaura Field Archers",
       "date": "2027-03-07",
-      "venue": "Club ground, see club site",
-      "town": "Derbyshire",
+      "venue": "Centaura ground, Aston-on-Trent, DE72 2AE",
+      "town": "Aston-on-Trent",
       "county": "Derbyshire",
-      "lat": 53.0,
-      "lng": -1.45,
-      "driveMins": 90,
+      "lat": 52.861,
+      "lng": -1.386,
+      "driveMins": 75,
       "environment": "outdoor",
       "discipline": "Field",
       "rounds": [
@@ -2729,23 +2897,23 @@
       "name": "SLA Rings Series Part 4",
       "host": "South Leeds Archers",
       "date": "2027-03-07",
-      "venue": "SLA Archery Centre",
-      "town": "Leeds",
+      "venue": "SLA Indoor Range, WF12 9QT",
+      "town": "Dewsbury",
       "county": "West Yorkshire",
-      "lat": 53.75,
-      "lng": -1.55,
-      "driveMins": 145,
+      "lat": 53.665,
+      "lng": -1.62,
+      "driveMins": 140,
       "environment": "indoor",
       "discipline": "Target",
       "rounds": [
-        "Portsmouth"
+        "Double Vegas 300"
       ],
       "status": "",
       "eligibility": "",
       "url": "https://www.hl-outdoors.co.uk/event/ses-0oij8wq5u4y/5th-sla-rings-series-part-4/",
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
-      "notes": ""
+      "notes": "Part 4 of the Rings Series: \"The Return of the Kings\". Sessions at 9am, 12 noon and 3pm."
     },
     {
       "id": "county-of-worcester-county-of-worcester-indoor-cha-202703",
@@ -2770,6 +2938,30 @@
       "added": "2026-11-26",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "lancs-league-muttley-crew-202703",
+      "name": "Lancashire League shoot at Muttley Crew",
+      "date": "2027-03-14",
+      "notes": "8 pounds, no booking needed.",
+      "host": "Lancashire League / Muttley Crew Archers",
+      "venue": "Muttley Crew ground, Prescot",
+      "town": "Prescot",
+      "county": "Merseyside",
+      "lat": 53.429,
+      "lng": -2.8,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D"
+      ],
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 155
     },
     {
       "id": "llandaff-city-bowmen-wa18-202703",
@@ -3584,6 +3776,30 @@
       "approxLocation": true
     },
     {
+      "id": "hna-nfas-shoot-202704",
+      "name": "NFAS Shoot (36 to 42 targets)",
+      "date": "2027-04-25",
+      "notes": "Big game scoring, food, drink and cake. Contact via the NFAS clubs page.",
+      "host": "Havering Nalgo Archers",
+      "venue": "Club woods at Sandon, see NFAS club list",
+      "town": "Sandon",
+      "county": "Essex",
+      "lat": 51.716,
+      "lng": 0.52,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D, big game scoring"
+      ],
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 100
+    },
+    {
       "id": "valley-bowmen-st-georges-day-202704",
       "name": "St George's Day",
       "host": "Valley Bowmen of Huddersfield",
@@ -3884,12 +4100,12 @@
       "name": "NFAS 36 3Ds",
       "host": "Ballands Bowmen",
       "date": "2027-05-09",
-      "venue": "Club ground, see club site",
-      "town": "Wiltshire",
-      "county": "Wiltshire",
-      "lat": 51.35,
-      "lng": -1.99,
-      "driveMins": 110,
+      "venue": "Club ground near Wincanton, see club site",
+      "town": "Wincanton",
+      "county": "Somerset",
+      "lat": 51.056,
+      "lng": -2.41,
+      "driveMins": 145,
       "environment": "outdoor",
       "discipline": "3D",
       "rounds": [
@@ -4203,7 +4419,7 @@
       "name": "The 3, 2, 1 Shoot",
       "host": "Belvoir Archers",
       "date": "2027-05-22",
-      "venue": "Belvoir Archers",
+      "venue": "Belvoir Archers ground, Works Lane, Barnstone",
       "town": "Vale of Belvoir",
       "county": "Nottinghamshire",
       "lat": 52.94,
@@ -4216,7 +4432,7 @@
       ],
       "status": "",
       "eligibility": "",
-      "url": "https://www.nottsarchery.co.uk/events/category/tournaments/",
+      "url": "https://www.nottsarchery.co.uk/event/belvoir-archers-the-archer-321-shoot-2027/",
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": "",
@@ -4593,6 +4809,30 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-29",
       "notes": ""
+    },
+    {
+      "id": "seedfield-2x20-3ds-202706",
+      "name": "2x20 3Ds",
+      "date": "2027-06-06",
+      "rounds": [
+        "2x20 3D"
+      ],
+      "notes": "10am start, catering available.",
+      "host": "Seedfield Archers",
+      "venue": "Seedfield, Bury",
+      "town": "Bury",
+      "county": "Greater Manchester",
+      "lat": 53.6,
+      "lng": -2.29,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 150
     },
     {
       "id": "magic-dragon-40-3ds-202706",
@@ -5152,7 +5392,7 @@
       "name": "Open Double 720",
       "host": "Belvoir Archers",
       "date": "2027-07-03",
-      "venue": "Belvoir Archers",
+      "venue": "Belvoir Archers ground, Works Lane, Barnstone",
       "town": "Vale of Belvoir",
       "county": "Nottinghamshire",
       "lat": 52.94,
@@ -5166,7 +5406,7 @@
       ],
       "status": "",
       "eligibility": "",
-      "url": "http://www.belvoirarchers.co.uk/",
+      "url": "https://www.nottsarchery.co.uk/event/belvoir-archers-wrs-double-wa70m-wa60m-wa50m-2027/",
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": "Crossbows included.",
@@ -5316,6 +5556,31 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "nfas-welsh-3d-championships-202707",
+      "name": "NFAS Welsh 3D Championships",
+      "host": "Blaidd Field Archers for NFAS",
+      "date": "2027-07-17",
+      "endDate": "2027-07-18",
+      "venue": "Details to be confirmed",
+      "town": "Wrexham",
+      "county": "Wrexham",
+      "lat": 53.046,
+      "lng": -2.993,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D"
+      ],
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates; Brighton Bowmen diary",
+      "notes": "Details to be confirmed. NFAS lists 16 to 18 July.",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 140
     },
     {
       "id": "dpa-inclusion-series-event-3-202707",
@@ -5612,7 +5877,7 @@
       "name": "Summer Windsors",
       "host": "Belvoir Archers",
       "date": "2027-08-07",
-      "venue": "Belvoir Archers",
+      "venue": "Belvoir Archers ground, Works Lane, Barnstone",
       "town": "Vale of Belvoir",
       "county": "Nottinghamshire",
       "lat": 52.94,
@@ -5625,7 +5890,7 @@
       ],
       "status": "UKRS",
       "eligibility": "",
-      "url": "https://www.nottsarchery.co.uk/events/category/tournaments/",
+      "url": "https://www.nottsarchery.co.uk/event/belvoir-archers-15th-ukrs-summer-windsor/",
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": "",
@@ -5828,6 +6093,30 @@
       "approxLocation": true
     },
     {
+      "id": "lytchett-summer-wa-weekend-202708",
+      "name": "Summer WA Weekend",
+      "host": "Bowmen of Lytchett",
+      "date": "2027-08-21",
+      "endDate": "2027-08-22",
+      "venue": "Purbeck Sports Centre",
+      "town": "Wareham",
+      "county": "Dorset",
+      "lat": 50.688,
+      "lng": -2.115,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "WA 720 (70m, 60m, 50m)"
+      ],
+      "status": "WRS",
+      "url": "https://forms.cloud.microsoft/r/sQ0L0AvUp9",
+      "source": "Brighton Bowmen diary",
+      "notes": "Link is the entry form.",
+      "eligibility": "",
+      "added": "2026-12-06",
+      "driveMins": 160
+    },
+    {
       "id": "merlin-field-archers-chris-jones-memorial-shoot-202708",
       "name": "Chris Jones Memorial Shoot",
       "host": "Merlin Field Archers",
@@ -6017,12 +6306,12 @@
       "name": "NFAS Shoot",
       "host": "Centaura Field Archers",
       "date": "2027-09-05",
-      "venue": "Club ground, see club site",
-      "town": "Derbyshire",
+      "venue": "Centaura ground, Aston-on-Trent, DE72 2AE",
+      "town": "Aston-on-Trent",
       "county": "Derbyshire",
-      "lat": 53.0,
-      "lng": -1.45,
-      "driveMins": 90,
+      "lat": 52.861,
+      "lng": -1.386,
+      "driveMins": 75,
       "environment": "outdoor",
       "discipline": "3D",
       "rounds": [
@@ -6033,7 +6322,7 @@
       "url": "https://nfas.net/clubs#club-63",
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
-      "notes": "",
+      "notes": "60th anniversary shoot: 2x20 3Ds and faces, catering.",
       "approxLocation": true
     },
     {
@@ -6205,6 +6494,54 @@
       "approxLocation": true
     },
     {
+      "id": "hna-nfas-shoot-202709",
+      "name": "NFAS Shoot (36 to 42 targets)",
+      "date": "2027-09-26",
+      "notes": "Big game scoring, food and drink. Contact via the NFAS clubs page.",
+      "host": "Havering Nalgo Archers",
+      "venue": "Club woods at Sandon, see NFAS club list",
+      "town": "Sandon",
+      "county": "Essex",
+      "lat": 51.716,
+      "lng": 0.52,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D, big game scoring"
+      ],
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 100
+    },
+    {
+      "id": "osprey-archers-predator-and-prey-2-x-20-202710",
+      "name": "Predator and Prey (2 x 20)",
+      "host": "Osprey Archers",
+      "date": "2027-09-26",
+      "venue": "Osprey Archers, see club site",
+      "town": "Poole",
+      "county": "Dorset",
+      "lat": 50.72,
+      "lng": -1.98,
+      "driveMins": 155,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D"
+      ],
+      "status": "",
+      "eligibility": "NFAS members only",
+      "url": "http://www.ospreyarchers.org.uk/",
+      "source": "Brighton Bowmen diary; NFAS shoot dates",
+      "added": "2026-11-26",
+      "notes": "NFAS shoot dates give Sunday 26 September (the Brighton diary says 26 October, a Tuesday). Check before travelling.",
+      "approxLocation": true
+    },
+    {
       "id": "pines-park-archers-nfas-40-targets-202710",
       "name": "NFAS 40 Targets",
       "host": "Pines Park Archers",
@@ -6304,7 +6641,7 @@
       "name": "Winter Windsor",
       "host": "Belvoir Archers",
       "date": "2027-10-09",
-      "venue": "Belvoir Archers",
+      "venue": "Belvoir Archers ground, Works Lane, Barnstone",
       "town": "Vale of Belvoir",
       "county": "Nottinghamshire",
       "lat": 52.94,
@@ -6317,11 +6654,35 @@
       ],
       "status": "",
       "eligibility": "",
-      "url": "https://www.belvoirarchers.co.uk/",
+      "url": "https://www.nottsarchery.co.uk/event/belvoir-archers-14th-winter-windsor-including-crossbows-non-record-status/",
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": "Crossbows included.",
       "approxLocation": true
+    },
+    {
+      "id": "seedfield-2x20-3ds-202710",
+      "name": "2x20 3Ds",
+      "date": "2027-10-10",
+      "rounds": [
+        "2x20 3D"
+      ],
+      "notes": "10am start, catering available.",
+      "host": "Seedfield Archers",
+      "venue": "Seedfield, Bury",
+      "town": "Bury",
+      "county": "Greater Manchester",
+      "lat": 53.6,
+      "lng": -2.29,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 150
     },
     {
       "id": "excaliber-archers-40-target-big-game-202710",
@@ -6514,30 +6875,6 @@
       "notes": ""
     },
     {
-      "id": "osprey-archers-predator-and-prey-2-x-20-202710",
-      "name": "Predator and Prey (2 x 20)",
-      "host": "Osprey Archers",
-      "date": "2027-10-26",
-      "venue": "Osprey Archers, see club site",
-      "town": "Poole",
-      "county": "Dorset",
-      "lat": 50.72,
-      "lng": -1.98,
-      "driveMins": 155,
-      "environment": "outdoor",
-      "discipline": "3D",
-      "rounds": [
-        "3D"
-      ],
-      "status": "",
-      "eligibility": "NFAS members only",
-      "url": "http://www.ospreyarchers.org.uk/",
-      "source": "Brighton Bowmen diary",
-      "added": "2026-11-26",
-      "notes": "",
-      "approxLocation": true
-    },
-    {
       "id": "hillingdon-archery-club-hillingdon-wrs-wa18-with-w-202711",
       "name": "Hillingdon WRS WA18 with WA Target Awards Weekend",
       "host": "Hillingdon Archery Club",
@@ -6656,6 +6993,30 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "lancs-league-muttley-crew-202711",
+      "name": "Lancashire League shoot at Muttley Crew",
+      "date": "2027-11-21",
+      "notes": "Includes the league prize giving. 8 pounds.",
+      "host": "Lancashire League / Muttley Crew Archers",
+      "venue": "Muttley Crew ground, Prescot",
+      "town": "Prescot",
+      "county": "Merseyside",
+      "lat": 53.429,
+      "lng": -2.8,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D"
+      ],
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "status": "",
+      "added": "2026-12-06",
+      "driveMins": 155
     },
     {
       "id": "liberty-archers-turkey-shoot-202711",
