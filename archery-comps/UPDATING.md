@@ -17,17 +17,34 @@ The two diaries below cover most of the country in one page each; read them in f
 gaps from the county sites and searches.
 
 Check, at least:
-- Archery GB Find a Competition: https://archerygb.org/competitions/find-a-competition (and individual listings at /competitions/find-a-competition/NNNNN)
+- HL Outdoors archery diaries: https://www.hl-outdoors.co.uk/events/type/indoor/ and https://www.hl-outdoors.co.uk/events/type/outdoor/
 - Brighton Bowmen Tournament Diary (has a County column): https://www.brightonbowmen.net/tournament-diary/
-- HL Outdoors archery diary: https://www.hl-outdoors.co.uk/events/type/indoor/ (and /events/type/outdoor/ if it exists)
+- ianseo: https://www.ianseo.net/TourList.php?Year=2027&countryid=GBR&comptime=&timeType=local (no per-comp links: use it to find comps, then link the HL Outdoors or organiser page)
+- Archery GB Find a Competition: https://archerygb.org/competitions/find-a-competition (and individual listings at /competitions/find-a-competition/NNNNN)
+- NFAS shoot dates: https://nfas.net/clubs/shoot-dates (mark "NFAS members only"; club venues at https://nfas.net/clubs)
+- EFAA shoot calendar: https://efaafieldarcher.com/shoot-calendar (mark these "EFAA members only")
 - NCAS: https://www.ncasarchery.org.uk/
 - Bedfordshire CAA: https://www.archerybeds.com/
-- Buckinghamshire AA: https://www.bucksarcheryassociation.org.uk/
-- Leicestershire and Rutland CAA, Warwickshire / CWAA, Cambridgeshire AA, EMAS (East Midlands), SCAS (Southern Counties)
-- EFAA shoot calendar: https://efaafieldarcher.com/shoot-calendar (mark these "EFAA members only")
-- NFAS shoot dates: https://nfas.net/clubs/shoot-dates (mark "NFAS members only")
-- Club pages: Archers of Raunds, Targetcraft, Towcester, Kettering Archers, WOAC, Long Buckby, Nene Bowmen, The Foxes, Bowmen of Glen, Kestrels, Clophill, Dunstable Bowmen, Eagle Bowmen of Bedford
+- Buckinghamshire AA: https://www.bucksarcheryassociation.org.uk/tournaments
+- Hampshire AA: https://haa.org.uk/events/eventsbyyear/2027
+- The Foxes: https://www.the-foxes.org.uk/events/
+- Archers of Raunds: https://archersofraunds.co.uk/
+- Leicester Foresters: https://www.laofac.co.uk/copy-of-competitions-2
+- Leicestershire and Rutland CAA: https://www.lrcaa.org/calendar
+- Warwickshire / CWAA: https://www.cwaa.org.uk/
+- Nottinghamshire: https://www.nottsarchery.co.uk/events/category/tournaments/
+- EMAS (East Midlands): https://emasarchery.co.uk/events/
+- Derbyshire: https://derbyshirearchery.com/events/
+- Worcestershire: https://www.worcestershirearchery.co.uk/upcomingshoots
+- SCAS (Southern Counties): https://scasarchery.org.uk/
+- Sussex: https://www.sussex-archery.org.uk/
+- Gloucestershire: https://glosarchery.com/events/
+- Targetcraft: https://targetcraft.co.uk/tournaments/
+- Yorkshire AA: http://www.yorkshirearchery.co.uk/upcoming.html
+- Other club pages: Towcester, Kettering Archers, WOAC, Long Buckby, Nene Bowmen, Bowmen of Glen, Kestrels, Clophill, Dunstable Bowmen, Eagle Bowmen of Bedford, Cambridgeshire AA
 - Web searches such as "archery tournament <month> <year> <county>", "Portsmouth tournament <year> <town>", "clout open <year> Northamptonshire"
+
+If a page won't open because it needs approval, search for it by name and open it from the search results. If it only returns an old stored copy, treat it as not read.
 
 Skip: university-only leagues (BUCS, TOUCAN), club-internal shoots, online/postal shoots, and anything you can't date.
 
