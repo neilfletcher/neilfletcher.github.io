@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:agb-junior-national-indoor-2026@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Archery GB Junior National Indoor Championships (Kenilworth)
@@ -28,7 +28,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:back2back-2026@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:Back2Back 2026 (Kenilworth)
@@ -45,7 +45,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wallingford-castle-archers-wallingford-indoor-seri-202612@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Wallingford Indoor Series Leg 3 (Didcot)
@@ -63,7 +63,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:archers-of-raunds-aor-portsmouth-double-portsmouth-202612@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AoR Portsmouth / Double Portsmouth (Raunds)
@@ -81,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:black-eagle-chocolate-2026@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Chocolate Shoot (Souldrop)
@@ -98,7 +98,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:foxes-worcester-2026@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Foxes Worcester (Leicester)
@@ -116,7 +116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:white-mark-bowmen-christmas-open-202612@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Christmas Open Shoot (Wooburn Green)
@@ -134,7 +134,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:long-buckby-archery-club-long-buckby-ac-frostbite-202701@neilfletcher.
  github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Long Buckby AC Frostbite Shoot (Daventry)
@@ -154,7 +154,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wallingford-castle-archers-wallingford-indoor-seri-202701@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Wallingford Indoor Series Leg 4 (Didcot)
@@ -172,7 +172,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clophill-archery-club-12th-clophill-triple-202701@neilfletcher.github.
  io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:12th Clophill Triple (Ampthill)
@@ -190,7 +190,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:evesham-archery-club-wmas-senior-indoor-championsh-202701@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:WMAS Senior Indoor Championships (Evesham)
@@ -209,7 +209,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aor-48th-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:AoR 48th Annual Indoor Tournament (Raunds)
@@ -229,7 +229,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:warwickshire-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Warwickshire (& Open) Indoor Senior and Junior Championships (Cove
@@ -248,7 +248,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merlin-efaa-international-2027@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:EFAA Classification Shoot (International) (Ashby-de-la-Zouch)
@@ -264,8 +264,25 @@ CATEGORIES:Outdoor,Field
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:white-mark-bowmen-open-202701@neilfletcher.github.io
+DTSTAMP:20261206T223222Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:White Mark Bowmen Open Shoot (Wooburn Green)
+LOCATION:White Mark Bowmen\, HP10 0JW\, Wooburn Green\, Buckinghamshire
+GEO:51.585;-0.69
+DESCRIPTION:Host: White Mark Bowmen\nOutdoor field\, Winter (indoor season
+ )\nRounds: Field\nAbout 75 min drive from Northampton\nRound to be confir
+ med.\nDetails and entry: https://www.hl-outdoors.co.uk/event/ses-19cikkzv
+ je1/white-mark-bowmen-open-shoot/
+URL:https://www.hl-outdoors.co.uk/event/ses-19cikkzvje1/white-mark-bowmen-
+ open-shoot/
+CATEGORIES:Outdoor,Field
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:the-foresters-foresters-ukrs-wa18m-202701@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Foresters UKRS WA18m (Enderby)
@@ -283,7 +300,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wmas-cwaa-wmas-and-cwaa-junior-ukrs-indoor-champio-202702@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:WMAS and CWAA Junior UKRS Indoor Championships (Wythall)
@@ -301,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wallingford-castle-archers-wallingford-indoor-seri-202702@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Wallingford Indoor Series Leg 5 (Didcot)
@@ -318,7 +335,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:targetcraft-annual-worcester-2027@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Targetcraft Annual Worcester (Rothwell)
@@ -339,7 +356,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:harlequin-bowhunters-valentines-shoot-36-3ds-202702@neilfletcher.githu
  b.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:Valentines Shoot (36 3Ds) (Leicestershire)
@@ -354,7 +371,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:harlequin-the-harlequin-indoor-weekend-202702@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:The Harlequin Indoor Weekend (Abingdon)
@@ -372,7 +389,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:wallingford-castle-archers-wallingford-indoor-seri-202702x@neilfletche
  r.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:Wallingford Indoor Series Leg 6 (Didcot)
@@ -390,7 +407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:see-entry-form-32nd-open-indoor-portsmouth-202702@neilfletcher.github.
  io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:32nd Open Indoor Portsmouth (Huntingdonshire)
@@ -408,7 +425,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merlin-efaa-expert-2027@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:EFAA Classification Shoot (Expert Field) (Ashby-de-la-Zouch)
@@ -426,7 +443,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:university-of-warwick-archery-club-university-of-w-202702@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:University of Warwick Indoor WA25 (Coventry)
@@ -444,7 +461,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:centaura-field-archers-nfas-shoot-202703@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:NFAS Shoot (Aston-on-Trent)
@@ -461,7 +478,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:northamptonshire-county-archery-society-ncas-count-202703@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:NCAS County and Open Indoor Championships (Raunds)
@@ -481,7 +498,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:oxfordshire-oxfordshire-junior-intermediate-and-no-202703@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Oxfordshire Junior\, Intermediate and Novice Indoor Championship (
@@ -500,7 +517,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:merlin-efaa-hunter-2027@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:EFAA Classification Shoot (Hunter) (Ashby-de-la-Zouch)
@@ -518,7 +535,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:black-arrow-field-archery-club-nfas-40-x-3ds-202704@neilfletcher.githu
  b.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:NFAS 40 x 3Ds (Leicestershire)
@@ -534,7 +551,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merlin-field-archers-efaa-classification-shoot-com-202704@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:EFAA Classification Shoot (Combination) (Ashby-de-la-Zouch)
@@ -552,7 +569,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:long-eaton-field-archers-bluebell-shoot-36-3ds-202705@neilfletcher.git
  hub.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:Bluebell Shoot (36 3Ds) (Long Eaton)
@@ -568,7 +585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:scas-regional-championship-202705@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Southern Counties Regional Championship: WA720\, H2H and single 72
@@ -586,7 +603,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:shipston-archers-run-archery-tournament-202705@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Run Archery Tournament (Shipston-on-Stour)
@@ -602,7 +619,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:city-of-cambridge-bowmen-double-double-wa-720-202705@neilfletcher.gith
  ub.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
 SUMMARY:Double Double WA 720 (Cambridge)
@@ -618,7 +635,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merlin-field-archers-efaa-classification-shoot-exp-202705@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:EFAA Classification Shoot (Expert Field) (Ashby-de-la-Zouch)
@@ -635,7 +652,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:harlequin-bowhunters-nfas-40-3ds-202705@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:NFAS 40 3Ds (Leicestershire)
@@ -650,7 +667,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:agb-national-tour-stage-3-meriden-202705@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270529
 DTEND;VALUE=DATE:20270601
 SUMMARY:Archery GB National Tour Stage 3: Meriden (Meriden)
@@ -669,7 +686,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:black-arrow-field-archery-club-nfas-40-x-3ds-202706@neilfletcher.githu
  b.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:NFAS 40 x 3Ds (Leicestershire)
@@ -686,7 +703,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:long-eaton-field-archers-summer-solstice-36-3ds-202706@neilfletcher.gi
  thub.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270620
 DTEND;VALUE=DATE:20270621
 SUMMARY:Summer Solstice (36 3Ds) (Long Eaton)
@@ -703,7 +720,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merlin-field-archers-efaa-classification-shoot-hun-202706@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
 SUMMARY:EFAA Classification Shoot (Hunter) (Ashby-de-la-Zouch)
@@ -720,7 +737,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:harlequin-bowhunters-predator-and-prey-202707@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270704
 DTEND;VALUE=DATE:20270705
 SUMMARY:Predator and Prey (Leicestershire)
@@ -737,7 +754,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merlin-field-archers-efaa-classification-shoot-exp-202707@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
 SUMMARY:EFAA Classification Shoot (Expert Field) (Ashby-de-la-Zouch)
@@ -754,7 +771,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:agb-50-plus-championships-202707@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270802
 SUMMARY:Archery GB 50+ Championships (Evesham)
@@ -772,7 +789,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merlin-field-archers-chris-jones-memorial-shoot-202708@neilfletcher.gi
  thub.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
 SUMMARY:Chris Jones Memorial Shoot (Ashby-de-la-Zouch)
@@ -790,7 +807,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:long-eaton-field-archers-late-summer-36-3ds-202708@neilfletcher.github
  .io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:Late Summer (36 3Ds) (Long Eaton)
@@ -806,7 +823,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:centaura-field-archers-nfas-shoot-202709@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:NFAS Shoot (Aston-on-Trent)
@@ -822,8 +839,25 @@ CATEGORIES:Outdoor,3D
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:meriden-eileen-plenderleith-windsor-202709@neilfletcher.github.io
+DTSTAMP:20261206T223222Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Eileen Plenderleith Memorial Windsor (inc. Novices) (Meriden)
+LOCATION:Meriden Archery Club\, Meriden\, West Midlands
+GEO:52.437;-1.645
+DESCRIPTION:Host: Meriden Archery Club\nOutdoor target\, Summer (outdoor s
+ eason)\nRounds: St George\, Albion\, Windsor\nAbout 55 min drive from Nor
+ thampton\nDetails and entry: https://www.hl-outdoors.co.uk/event/ses-1w1k
+ 9cs4zux/eileen-plenderleith-memorial-windsor-inc-novices/
+URL:https://www.hl-outdoors.co.uk/event/ses-1w1k9cs4zux/eileen-plenderleit
+ h-memorial-windsor-inc-novices/
+CATEGORIES:Outdoor,Target
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:harlequin-bowhunters-nfas-40-3ds-202710@neilfletcher.github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:NFAS 40 3Ds (Leicestershire)
@@ -840,7 +874,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merlin-field-archers-efaa-classification-shoot-hun-202710@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20271024
 DTEND;VALUE=DATE:20271025
 SUMMARY:EFAA Classification Shoot (Hunter) (Ashby-de-la-Zouch)
@@ -858,7 +892,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:merlin-field-archers-efaa-classification-shoot-exp-202711@neilfletcher
  .github.io
-DTSTAMP:20261206T190359Z
+DTSTAMP:20261206T223222Z
 DTSTART;VALUE=DATE:20271128
 DTEND;VALUE=DATE:20271129
 SUMMARY:EFAA Classification Shoot (Expert Field) (Ashby-de-la-Zouch)

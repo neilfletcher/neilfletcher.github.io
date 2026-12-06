@@ -504,29 +504,6 @@
       "notes": "Part of a monthly winter series."
     },
     {
-      "id": "herefordshire-long-metric-county-shoot-202612",
-      "name": "Herefordshire County Shoot (Long Metric)",
-      "host": "Herefordshire Archery Association / Bromyard Bowmen",
-      "date": "2026-12-06",
-      "venue": "Luctonians Sports Club, Mortimer Park, HR6 9SB",
-      "town": "Kingsland",
-      "county": "Herefordshire",
-      "lat": 52.248,
-      "lng": -2.813,
-      "driveMins": 115,
-      "environment": "outdoor",
-      "discipline": "Target",
-      "rounds": [
-        "Long Metric"
-      ],
-      "status": "",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-1fc8862pe4g/county-shoot/",
-      "source": "HL Outdoors diary",
-      "added": "2026-11-29",
-      "notes": "Low-cost county winter shoot."
-    },
-    {
       "id": "clwyd-archers-clwyd-archers-portsmouth-202612",
       "name": "Clwyd Archers Portsmouth",
       "host": "Clwyd Archers",
@@ -923,6 +900,29 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "herefordshire-long-metric-county-shoot-202612",
+      "name": "Herefordshire County Shoot (Long Metric)",
+      "host": "Herefordshire Archery Association / Bromyard Bowmen",
+      "date": "2026-12-27",
+      "venue": "Luctonians Sports Club, Mortimer Park, HR6 9SB",
+      "town": "Kingsland",
+      "county": "Herefordshire",
+      "lat": 52.248,
+      "lng": -2.813,
+      "driveMins": 115,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "Long Metric"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1udrq297tv9/county-shoot/",
+      "source": "HL Outdoors diary (outdoor)",
+      "added": "2026-11-29",
+      "notes": "Low-cost county winter shoot."
     },
     {
       "id": "south-wilts-archery-club-the-not-boxing-day-shoot-202612",
@@ -1554,6 +1554,30 @@
       "notes": ""
     },
     {
+      "id": "droitwich-wa-combined-202701",
+      "name": "Droitwich Archery WA Combined",
+      "host": "Droitwich Archery",
+      "date": "2027-01-24",
+      "venue": "Tom Savage Sports Hall",
+      "town": "Droitwich",
+      "county": "Worcestershire",
+      "lat": 52.267,
+      "lng": -2.15,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "WA Combined (WA25 and WA18)"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0ynjrakwtoa/droitwich-archery-wa-combined/",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 85
+    },
+    {
       "id": "merlin-efaa-international-2027",
       "name": "EFAA Classification Shoot (International)",
       "host": "Merlin Field Archers",
@@ -1648,6 +1672,29 @@
       "approxLocation": true
     },
     {
+      "id": "white-mark-bowmen-open-202701",
+      "name": "White Mark Bowmen Open Shoot",
+      "host": "White Mark Bowmen",
+      "date": "2027-01-24",
+      "venue": "White Mark Bowmen, HP10 0JW",
+      "town": "Wooburn Green",
+      "county": "Buckinghamshire",
+      "lat": 51.585,
+      "lng": -0.69,
+      "environment": "outdoor",
+      "discipline": "Field",
+      "rounds": [
+        "Field"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-19cikkzvje1/white-mark-bowmen-open-shoot/",
+      "notes": "Round to be confirmed.",
+      "status": "",
+      "eligibility": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 75
+    },
+    {
       "id": "assheton-worcester-open-202701",
       "name": "Worcester Open Competition",
       "host": "Assheton Bowmen",
@@ -1740,6 +1787,30 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": "Stage 3 of the Countesthorpe Triple."
+    },
+    {
+      "id": "wigan-inter-club-team-frostbite-202701",
+      "name": "Inter-Club Double Team Frostbite",
+      "host": "See listing",
+      "date": "2027-01-31",
+      "venue": "Wigan Lane Sports and Community Hub",
+      "town": "Wigan",
+      "county": "Greater Manchester",
+      "lat": 53.56,
+      "lng": -2.63,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "Double Frostbite"
+      ],
+      "eligibility": "Club teams",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-069dz6gxgjm/inter-club-double-team-frostbite/",
+      "notes": "Team event between clubs. Check the listing for how to enter.",
+      "status": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 160
     },
     {
       "id": "peacock-archers-peacock-archers-wa18-202701",
@@ -2916,6 +2987,30 @@
       "notes": "Part 4 of the Rings Series: \"The Return of the Kings\". Sessions at 9am, 12 noon and 3pm."
     },
     {
+      "id": "bowbrook-fundraiser-wa720-h2h-202703",
+      "name": "Bowbrook Fundraiser Series: WA720 and H2H",
+      "host": "Bowbrook Archers",
+      "date": "2027-03-13",
+      "venue": "Bowbrook Archers, Withington",
+      "town": "Shrewsbury",
+      "county": "Shropshire",
+      "lat": 52.72,
+      "lng": -2.62,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "WA 720",
+        "Head to head"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0qwbs31f2eg/bowbrook-fundraiser-series-wa720-h2h/",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 110
+    },
+    {
       "id": "county-of-worcester-county-of-worcester-indoor-cha-202703",
       "name": "County of Worcester Indoor Championships and Open",
       "host": "County of Worcester",
@@ -3681,6 +3776,31 @@
       "notes": ""
     },
     {
+      "id": "agb-national-tour-stage-1-bucks-bounty-202704",
+      "name": "Archery GB National Tour Stage 1: Bucks and Bounty",
+      "host": "Archery GB",
+      "date": "2027-04-24",
+      "endDate": "2027-04-25",
+      "venue": "Lilleshall National Sports Centre, TF10 9AT",
+      "town": "Newport",
+      "county": "Shropshire",
+      "lat": 52.729,
+      "lng": -2.383,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "WA 1440",
+        "WA 720"
+      ],
+      "status": "WRS",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0ei0xyt5fhw/archery-gb-national-tour-stage-1-bucks-and-bounty-tournament/",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 100
+    },
+    {
       "id": "deer-park-archers-wa50m-longbow-head-to-heads-202704",
       "name": "WA50M Longbow Head to Heads",
       "host": "Deer Park Archers",
@@ -4048,6 +4168,29 @@
       "notes": ""
     },
     {
+      "id": "llantarnam-wrs-wa1440-202705",
+      "name": "World Record Status WA 1440",
+      "date": "2027-05-08",
+      "rounds": [
+        "WA 1440"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1ua53qlylk6/world-record-status-wa-1440/",
+      "host": "Llantarnam Archery Club",
+      "venue": "Rougemont School, Malpas Road, NP20 6QB",
+      "town": "Newport",
+      "county": "Gwent",
+      "lat": 51.607,
+      "lng": -3.0,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "status": "WRS",
+      "source": "HL Outdoors diary (outdoor); ianseo",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "driveMins": 135
+    },
+    {
       "id": "lyme-valley-archers-big-kev-s-memorial-shoot-202705",
       "name": "Big Kev's Memorial Shoot",
       "host": "Lyme Valley Archers",
@@ -4072,6 +4215,32 @@
       "approxLocation": true
     },
     {
+      "id": "cadac-bill-tucker-memorial-202705",
+      "name": "CADAC Bill Tucker Memorial Tournament",
+      "host": "Colchester and District Archery Club",
+      "date": "2027-05-09",
+      "venue": "CADAC Shooting Ground, CO4 5YX",
+      "town": "Colchester",
+      "county": "Essex",
+      "lat": 51.92,
+      "lng": 0.93,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "York",
+        "Hereford",
+        "Western",
+        "Western 40"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-17wpr6c8gzc/cadac-bill-tucker-memorial-tournament/",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 115
+    },
+    {
       "id": "friars-gate-archers-foresters-field-target-spring-202705",
       "name": "Foresters Field Target Spring Shoot",
       "host": "Friars Gate Archers",
@@ -4094,6 +4263,29 @@
       "added": "2026-11-26",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "valley-bowmen-longbow-memorial-202705",
+      "name": "Longbow Memorial Shoot",
+      "date": "2027-05-09",
+      "rounds": [
+        "Western"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1oomninkypq/longbow-memorial-shoot/",
+      "host": "Valley Bowmen of Huddersfield",
+      "venue": "Valley Bowmen of Huddersfield",
+      "town": "Huddersfield",
+      "county": "West Yorkshire",
+      "lat": 53.645,
+      "lng": -1.78,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 140
     },
     {
       "id": "ballands-bowmen-nfas-36-3ds-202705",
@@ -4166,6 +4358,29 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "llantarnam-wrs-double-720-202705",
+      "name": "World Record Status Double 720",
+      "date": "2027-05-09",
+      "rounds": [
+        "Double WA 720"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0pb1jc0gyib/world-record-status-double-720/",
+      "host": "Llantarnam Archery Club",
+      "venue": "Rougemont School, Malpas Road, NP20 6QB",
+      "town": "Newport",
+      "county": "Gwent",
+      "lat": 51.607,
+      "lng": -3.0,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "status": "WRS",
+      "source": "HL Outdoors diary (outdoor); ianseo",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "driveMins": 135
     },
     {
       "id": "valley-bowmen-novice-outdoor-202705",
@@ -4586,6 +4801,33 @@
       "approxLocation": true
     },
     {
+      "id": "phoenix-bowmen-novice-windsor-202705",
+      "name": "Phoenix Bowmen Open Novice Windsor Competition",
+      "host": "Phoenix Bowmen",
+      "date": "2027-05-29",
+      "venue": "Old Rishworthians RUFC",
+      "town": "Ripponden",
+      "county": "West Yorkshire",
+      "lat": 53.672,
+      "lng": -1.94,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "Windsor",
+        "Windsor 50",
+        "Windsor 40",
+        "Windsor 30"
+      ],
+      "eligibility": "Novices",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0ejrxyh29rw/phoenix-bowmen-open-novice-windsor-competition/",
+      "status": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 150
+    },
+    {
       "id": "minchinhampton-46th-annual-open-202705",
       "name": "46th Annual Open Tournament",
       "host": "Bowmen of Minchinhampton",
@@ -4709,6 +4951,29 @@
       "added": "2026-11-26",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "valley-bowmen-university-challenge-202705",
+      "name": "University Challenge",
+      "date": "2027-05-30",
+      "rounds": [
+        "WA 900"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0li48hw3vqz/university-challenge/",
+      "host": "Valley Bowmen of Huddersfield",
+      "venue": "Valley Bowmen of Huddersfield",
+      "town": "Huddersfield",
+      "county": "West Yorkshire",
+      "lat": 53.645,
+      "lng": -1.78,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 140
     },
     {
       "id": "forest-of-bere-bowmen-fobb-team-shoot-202705",
@@ -5074,6 +5339,30 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "bath-archers-novices-202706",
+      "name": "Bath Archers Novices Tournament",
+      "host": "Bath Archers",
+      "date": "2027-06-19",
+      "venue": "Bath Archers",
+      "town": "Bath",
+      "county": "Somerset",
+      "lat": 51.38,
+      "lng": -2.36,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "National"
+      ],
+      "eligibility": "Novices",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-068621kg1mc/bath-archers-novices-tournament/",
+      "status": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 120
     },
     {
       "id": "druids-field-archers-solstice-shoot-36-3ds-202706",
@@ -6468,6 +6757,75 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "moonlight-shoot-basildon-202709",
+      "name": "Moonlight Shoot",
+      "host": "See listing",
+      "date": "2027-09-25",
+      "venue": "Basildon Rugby Club",
+      "town": "Basildon",
+      "county": "Essex",
+      "lat": 51.585,
+      "lng": 0.47,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0xyfpd5lcvj/moonlight-shoot/",
+      "notes": "Round to be confirmed.",
+      "status": "",
+      "eligibility": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 105
+    },
+    {
+      "id": "agb-national-county-team-champs-202709",
+      "name": "National County Team Championships",
+      "host": "Archery GB",
+      "date": "2027-09-25",
+      "endDate": "2027-09-26",
+      "venue": "Lilleshall National Sports Centre, TF10 9AT",
+      "town": "Newport",
+      "county": "Shropshire",
+      "lat": 52.729,
+      "lng": -2.383,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [],
+      "eligibility": "County teams only",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0awy15m8d4k/national-county-team-championships/",
+      "status": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 100
+    },
+    {
+      "id": "meriden-eileen-plenderleith-windsor-202709",
+      "name": "Eileen Plenderleith Memorial Windsor (inc. Novices)",
+      "host": "Meriden Archery Club",
+      "date": "2027-09-26",
+      "venue": "Meriden Archery Club",
+      "town": "Meriden",
+      "county": "West Midlands",
+      "lat": 52.437,
+      "lng": -1.645,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "St George",
+        "Albion",
+        "Windsor"
+      ],
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1w1k9cs4zux/eileen-plenderleith-memorial-windsor-inc-novices/",
+      "status": "",
+      "eligibility": "",
+      "notes": "",
+      "added": "2026-12-06",
+      "source": "HL Outdoors diary (outdoor)",
+      "driveMins": 55
     },
     {
       "id": "duvelle-bowmen-nfas-36-mixed-202709",
