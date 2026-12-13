@@ -10,42 +10,9 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:agb-junior-national-indoor-2026@neilfletcher.github.io
-DTSTAMP:20261206T223222Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Archery GB Junior National Indoor Championships (Kenilworth)
-LOCATION:Stoneleigh Park\, CV8 2LZ\, Kenilworth\, Warwickshire
-GEO:52.344;-1.523
-DESCRIPTION:Host: Archery GB\nIndoor target\, Winter (indoor season)\nRoun
- ds: Portsmouth\nEligibility: Juniors only\nAbout 45 min drive from Northa
- mpton\nSame weekend and venue as the senior Nationals and the Back2Back.\
- nDetails and entry: https://archerygb.org/competitions/national-tournamen
- ts
-URL:https://archerygb.org/competitions/national-tournaments
-CATEGORIES:Indoor,Target
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:back2back-2026@neilfletcher.github.io
-DTSTAMP:20261206T223222Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Back2Back 2026 (Kenilworth)
-LOCATION:Stoneleigh Park\, CV8 2LZ\, Kenilworth\, Warwickshire
-GEO:52.344;-1.523
-DESCRIPTION:Host: Archery GB\nIndoor target\, Winter (indoor season)\nRoun
- ds: WA 18m\nAbout 45 min drive from Northampton\nKnockout format\, last a
- rcher standing wins. Great to watch.\nDetails and entry: https://archeryg
- b.org/shoot-compete/compete/archery-gb-competitions
-URL:https://archerygb.org/shoot-compete/compete/archery-gb-competitions
-CATEGORIES:Indoor,Target
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:archers-of-raunds-aor-portsmouth-double-portsmouth-202612@neilfletcher
  .github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:AoR Portsmouth / Double Portsmouth (Raunds)
@@ -63,7 +30,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:black-eagle-chocolate-2026@neilfletcher.github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Chocolate Shoot (Souldrop)
@@ -80,7 +47,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:foxes-worcester-2026@neilfletcher.github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Foxes Worcester (Leicester)
@@ -99,7 +66,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:long-buckby-archery-club-long-buckby-ac-frostbite-202701@neilfletcher.
  github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Long Buckby AC Frostbite Shoot (Daventry)
@@ -119,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clophill-archery-club-12th-clophill-triple-202701@neilfletcher.github.
  io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:12th Clophill Triple (Ampthill)
@@ -136,7 +103,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aor-48th-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:AoR 48th Annual Indoor Tournament (Raunds)
@@ -156,7 +123,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:warwickshire-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Warwickshire (& Open) Indoor Senior and Junior Championships (Cove
@@ -175,7 +142,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:targetcraft-annual-worcester-2027@neilfletcher.github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Targetcraft Annual Worcester (Rothwell)
@@ -196,7 +163,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:northamptonshire-county-archery-society-ncas-count-202703@neilfletcher
  .github.io
-DTSTAMP:20261206T223222Z
+DTSTAMP:20261213T190916Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:NCAS County and Open Indoor Championships (Raunds)
@@ -210,6 +177,82 @@ DESCRIPTION:Host: Northamptonshire County Archery Society\nIndoor target\,
  ps-2027/
 URL:https://www.hl-outdoors.co.uk/event/ses-20dp2bkecuf/ncas-county-and-op
  en-indoor-championships-2027/
+CATEGORIES:Indoor,Target
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:emas-clout-champs-202710@neilfletcher.github.io
+DTSTAMP:20261213T190916Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:EMAS Senior and Junior Clout Championships (Kettering)
+LOCATION:See the entry form for the venue\, Kettering\, Northamptonshire
+GEO:52.398;-0.726
+DESCRIPTION:Host: Kettering Archers for EMAS\nOutdoor clout\, Winter (indo
+ or season)\nRounds: Clout\nAbout 30 min drive from Northampton\nDate and 
+ host from the EMAS tournament rota\; entry form not out yet. Includes the
+  open senior inter-counties clout teams.\nDetails and entry: https://emas
+ archery.co.uk/east-midlands-archery-society-tournament-rota-2013-to-2017/
+URL:https://emasarchery.co.uk/east-midlands-archery-society-tournament-rot
+ a-2013-to-2017/
+CATEGORIES:Outdoor,Clout
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agb-national-indoor-2027@neilfletcher.github.io
+DTSTAMP:20261213T190916Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271205
+SUMMARY:Archery GB National Indoor Championships (Kenilworth)
+LOCATION:Venue to be confirmed\, Kenilworth\, Warwickshire
+GEO:52.344;-1.523
+DESCRIPTION:Host: Archery GB\nIndoor target\, Winter (indoor season)\nRoun
+ ds: To be confirmed\nAbout 45 min drive from Northampton\nDates from the 
+ Archery GB 2027 events calendar. Venue not yet confirmed (the 2026 editio
+ n was at Stoneleigh Park\, so the drive time assumes that). Entries will 
+ open on the Archery GB members portal.\nDetails and entry: https://www.hl
+ -outdoors.co.uk/event/ses-27agv8osd57/archery-gb-national-indoor-champion
+ ships/
+URL:https://www.hl-outdoors.co.uk/event/ses-27agv8osd57/archery-gb-nationa
+ l-indoor-championships/
+CATEGORIES:Indoor,Target
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:agb-junior-national-indoor-2027@neilfletcher.github.io
+DTSTAMP:20261213T190916Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Archery GB Junior National Indoor Championships (Kenilworth)
+LOCATION:Venue to be confirmed\, Kenilworth\, Warwickshire
+GEO:52.344;-1.523
+DESCRIPTION:Host: Archery GB\nIndoor target\, Winter (indoor season)\nRoun
+ ds: To be confirmed\nEligibility: Juniors only\nAbout 45 min drive from N
+ orthampton\nSame weekend as the senior Nationals. Venue not yet confirmed
+ \; the drive time assumes Stoneleigh Park\, as in 2026.\nDetails and entr
+ y: https://www.hl-outdoors.co.uk/event/ses-03xktoa7v1r/agb-junior-nationa
+ l-indoor-championships-2027/
+URL:https://www.hl-outdoors.co.uk/event/ses-03xktoa7v1r/agb-junior-nationa
+ l-indoor-championships-2027/
+CATEGORIES:Indoor,Target
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:back2back-2027@neilfletcher.github.io
+DTSTAMP:20261213T190916Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Archery GB National Back2Back Competition (Kenilworth)
+LOCATION:Venue to be confirmed\, Kenilworth\, Warwickshire
+GEO:52.344;-1.523
+DESCRIPTION:Host: Archery GB\nIndoor target\, Winter (indoor season)\nRoun
+ ds: To be confirmed\nAbout 45 min drive from Northampton\nKnockout format
+ \, last archer standing wins. Venue not yet confirmed\; the drive time as
+ sumes Stoneleigh Park\, as in 2026.\nDetails and entry: https://www.hl-ou
+ tdoors.co.uk/event/ses-1zitonfzpf3/archery-gb-national-back2back-competit
+ ion/
+URL:https://www.hl-outdoors.co.uk/event/ses-1zitonfzpf3/archery-gb-nationa
+ l-back2back-competition/
 CATEGORIES:Indoor,Target
 TRANSP:TRANSPARENT
 END:VEVENT

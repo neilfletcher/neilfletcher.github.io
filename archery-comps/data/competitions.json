@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-13",
     "home": {
       "name": "Northampton",
       "lat": 52.2405,
@@ -57,75 +57,6 @@
     "launched": "2026-11-26"
   },
   "competitions": [
-    {
-      "id": "compton-archery-compton-archery-portsmouth-202611",
-      "name": "Compton Archery Portsmouth",
-      "host": "Compton Archery",
-      "date": "2026-11-27",
-      "venue": "Llantrisant Leisure Centre",
-      "town": "Llantrisant",
-      "county": "Rhondda Cynon Taf",
-      "lat": 51.542,
-      "lng": -3.375,
-      "driveMins": 160,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "Portsmouth"
-      ],
-      "status": "",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-0pe52yi8j45/compton-archery-portsmouth/",
-      "source": "HL Outdoors diary",
-      "added": "2026-11-26",
-      "notes": ""
-    },
-    {
-      "id": "bcaa-open-indoor-2026",
-      "name": "BCAA Open Indoor Championships",
-      "host": "Clophill AC for the Bedfordshire County Archery Association",
-      "date": "2026-11-28",
-      "venue": "Polhill Avenue (see entry form)",
-      "town": "Bedford",
-      "county": "Bedfordshire",
-      "lat": 52.145,
-      "lng": -0.45,
-      "driveMins": 35,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "Portsmouth"
-      ],
-      "status": "UKRS",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-2df2s3gc2kz/bedfordshire-county-archery-association-indoor-county-and-open-championships-202/",
-      "source": "Brighton Bowmen diary; BCAA",
-      "added": "2026-11-26",
-      "notes": "Bedfordshire county championships with open entry."
-    },
-    {
-      "id": "county-of-oxfordshire-archery-county-of-oxfordshir-202611",
-      "name": "County of Oxfordshire Indoor Championships",
-      "host": "County of Oxfordshire Archery",
-      "date": "2026-11-28",
-      "venue": "Didcot Girls School",
-      "town": "Didcot",
-      "county": "Oxfordshire",
-      "lat": 51.606,
-      "lng": -1.243,
-      "driveMins": 75,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "WA 18m"
-      ],
-      "status": "",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-0zrhes5gpic/county-of-oxfordshire-indoor-championships/",
-      "source": "HL Outdoors diary",
-      "added": "2026-11-26",
-      "notes": ""
-    },
     {
       "id": "aca-aca-indoor-tournament-202611",
       "name": "ACA Indoor Tournament",
@@ -1227,6 +1158,30 @@
       "source": "Brighton Bowmen diary; HL Outdoors diary",
       "added": "2026-11-26",
       "notes": "West Midlands regional championships, also run as the Evesham Open."
+    },
+    {
+      "id": "redhill-archers-novices-202701",
+      "name": "Redhill Archers Novices",
+      "host": "Redhill Archers",
+      "date": "2027-01-16",
+      "venue": "See the entry form for the venue",
+      "town": "Wythall",
+      "county": "Worcestershire",
+      "lat": 52.38,
+      "lng": -1.89,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "TBC"
+      ],
+      "status": "",
+      "eligibility": "Novices",
+      "url": "https://redhillarchers.co.uk/",
+      "source": "Worcestershire Archery upcoming shoots",
+      "notes": "Listed by Worcestershire Archery; entry details are on the club website.",
+      "driveMins": 70,
+      "added": "2026-12-13"
     },
     {
       "id": "waa-welsh-junior-indoor-202701",
@@ -2940,6 +2895,30 @@
       "notes": ""
     },
     {
+      "id": "lrcaa-indoor-champs-202703",
+      "name": "Leicestershire and Rutland Indoor Championships",
+      "host": "Kirby Muxloe AC for L&RCAA",
+      "date": "2027-03-07",
+      "venue": "See the entry form for the venue",
+      "town": "Kirby Muxloe",
+      "county": "Leicestershire",
+      "lat": 52.635,
+      "lng": -1.23,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "TBC"
+      ],
+      "status": "UKRS",
+      "eligibility": "",
+      "url": "https://www.lrcaa.org/calendar/2027/3/7/lamprcaa-indoor-champs-hosted-by-kirby-muxloe-ac",
+      "source": "L&RCAA calendar",
+      "notes": "County championships with online and PDF entry forms on the listing: check whether archers from outside the county can enter.",
+      "driveMins": 50,
+      "added": "2026-12-13"
+    },
+    {
       "id": "centaura-field-archers-nfas-shoot-202703",
       "name": "NFAS Shoot",
       "host": "Centaura Field Archers",
@@ -2985,6 +2964,30 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": "Part 4 of the Rings Series: \"The Return of the Kings\". Sessions at 9am, 12 noon and 3pm."
+    },
+    {
+      "id": "yorkshire-indoor-champs-202703",
+      "name": "Yorkshire Indoor Championships",
+      "host": "Yorkshire Archery Association",
+      "date": "2027-03-07",
+      "venue": "Sandburn Hall",
+      "town": "York",
+      "county": "North Yorkshire",
+      "lat": 53.99,
+      "lng": -0.99,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Portsmouth"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1szu0w56kwy/yorkshire-indoor-championships/",
+      "source": "HL Outdoors diary",
+      "notes": "County championships: check the entry form for whether archers from outside Yorkshire can enter.",
+      "driveMins": 165,
+      "added": "2026-12-13"
     },
     {
       "id": "bowbrook-fundraiser-wa720-h2h-202703",
@@ -3057,6 +3060,29 @@
       "status": "",
       "added": "2026-12-06",
       "driveMins": 155
+    },
+    {
+      "id": "lincolnshire-indoor-champs-202703",
+      "name": "Lincolnshire Indoor Championships",
+      "host": "Lincolnshire County Archery",
+      "date": "2027-03-14",
+      "venue": "West Lindsey Leisure Centre, DN21 1PB",
+      "town": "Gainsborough",
+      "county": "Lincolnshire",
+      "lat": 53.3946,
+      "lng": -0.7704,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Portsmouth"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-24crc07ct7f/lincolnshire-indoor-championships/",
+      "source": "HL Outdoors diary",
+      "notes": "County championships: check the entry form for whether archers from outside Lincolnshire can enter.",
+      "driveMins": 110,
+      "added": "2026-12-13"
     },
     {
       "id": "llandaff-city-bowmen-wa18-202703",
@@ -3269,6 +3295,29 @@
       "source": "HL Outdoors diary; Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "wigan-orrell-open-portsmouth-202703",
+      "name": "Wigan and Orrell Archers Annual Open Portsmouth",
+      "host": "Wigan and Orrell Archers",
+      "date": "2027-03-21",
+      "venue": "Winstanley College, Billinge, WN5 7XF",
+      "town": "Wigan",
+      "county": "Greater Manchester",
+      "lat": 53.511,
+      "lng": -2.713,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Portsmouth"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-28e4ke2xmbc/wigan-and-orrell-archers-annual-open-portsmouth/",
+      "source": "HL Outdoors diary",
+      "notes": "",
+      "driveMins": 160,
+      "added": "2026-12-13"
     },
     {
       "id": "excaliber-archers-easter-shoot-202703",
@@ -6016,6 +6065,30 @@
       "approxLocation": true
     },
     {
+      "id": "lancs-league-foxhill-202708",
+      "name": "Lancashire League shoot at Foxhill Bowmen",
+      "host": "Foxhill Bowmen",
+      "date": "2027-08-01",
+      "venue": "Foxhill Bowmen ground, Barley",
+      "town": "Barley",
+      "county": "Lancashire",
+      "lat": 53.859,
+      "lng": -2.273,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D"
+      ],
+      "status": "",
+      "eligibility": "NFAS members only",
+      "url": "https://nfas.net/clubs",
+      "source": "NFAS shoot dates",
+      "notes": "10 pounds.",
+      "driveMins": 170,
+      "added": "2026-12-13"
+    },
+    {
       "id": "spirit-of-sherwood-nfas-40-x-3ds-202708",
       "name": "NFAS 40 x 3Ds",
       "host": "Spirit of Sherwood",
@@ -6759,6 +6832,30 @@
       "approxLocation": true
     },
     {
+      "id": "phoenix-floodlit-national-202709",
+      "name": "Floodlit Pie and Peas National",
+      "host": "Phoenix Bowmen",
+      "date": "2027-09-25",
+      "venue": "Old Rishworthians RUFC",
+      "town": "Ripponden",
+      "county": "West Yorkshire",
+      "lat": 53.672,
+      "lng": -1.94,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "National"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://yorkshirearchery.co.uk/EntryForms/2027-09-25_PhoenixBowmenFloodlitNational.pdf",
+      "source": "Yorkshire Archery calendar",
+      "notes": "A National shot under floodlights, with pie and peas.",
+      "driveMins": 150,
+      "added": "2026-12-13"
+    },
+    {
       "id": "moonlight-shoot-basildon-202709",
       "name": "Moonlight Shoot",
       "host": "See listing",
@@ -7067,6 +7164,30 @@
       "approxLocation": true
     },
     {
+      "id": "emas-clout-champs-202710",
+      "name": "EMAS Senior and Junior Clout Championships",
+      "host": "Kettering Archers for EMAS",
+      "date": "2027-10-10",
+      "venue": "See the entry form for the venue",
+      "town": "Kettering",
+      "county": "Northamptonshire",
+      "lat": 52.398,
+      "lng": -0.726,
+      "approxLocation": true,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://emasarchery.co.uk/east-midlands-archery-society-tournament-rota-2013-to-2017/",
+      "source": "EMAS tournament rota",
+      "notes": "Date and host from the EMAS tournament rota; entry form not out yet. Includes the open senior inter-counties clout teams.",
+      "driveMins": 30,
+      "added": "2026-12-13"
+    },
+    {
       "id": "harlequin-bowhunters-nfas-40-3ds-202710",
       "name": "NFAS 40 3Ds",
       "host": "Harlequin Bowhunters",
@@ -7231,6 +7352,54 @@
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "wymondham-6th-winter-worcester-202710",
+      "name": "Wymondham Archers 6th Winter Worcester",
+      "host": "Wymondham Archers",
+      "date": "2027-10-31",
+      "venue": "See the entry form for the venue",
+      "town": "Wymondham",
+      "county": "Norfolk",
+      "lat": 52.57,
+      "lng": 1.116,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Worcester"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1pfabd6o7d3/wymondham-archers-6th-winter-worcester/",
+      "source": "HL Outdoors diary",
+      "notes": "",
+      "driveMins": 120,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "chantry-longbow-worcester-202711",
+      "name": "Double 2-way Worcester Open Longbow",
+      "host": "Chantry Bowmen",
+      "date": "2027-11-06",
+      "venue": "See the entry form for the venue",
+      "town": "Rotherham",
+      "county": "South Yorkshire",
+      "lat": 53.41,
+      "lng": -1.32,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Worcester"
+      ],
+      "status": "",
+      "eligibility": "Longbow only",
+      "url": "https://yorkshirearchery.co.uk/EntryForms/2027-11-06_ChantryLongbowIndoor.pdf",
+      "source": "Yorkshire Archery calendar",
+      "notes": "",
+      "driveMins": 115,
+      "added": "2026-12-13"
     },
     {
       "id": "hillingdon-archery-club-hillingdon-wrs-wa18-with-w-202711",
@@ -7446,6 +7615,79 @@
       "added": "2026-11-29",
       "notes": "Random distances.",
       "approxLocation": true
+    },
+    {
+      "id": "agb-national-indoor-2027",
+      "name": "Archery GB National Indoor Championships",
+      "host": "Archery GB",
+      "date": "2027-12-03",
+      "endDate": "2027-12-04",
+      "venue": "Venue to be confirmed",
+      "town": "Kenilworth",
+      "county": "Warwickshire",
+      "lat": 52.344,
+      "lng": -1.523,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "To be confirmed"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-27agv8osd57/archery-gb-national-indoor-championships/",
+      "source": "HL Outdoors diary",
+      "notes": "Dates from the Archery GB 2027 events calendar. Venue not yet confirmed (the 2026 edition was at Stoneleigh Park, so the drive time assumes that). Entries will open on the Archery GB members portal.",
+      "driveMins": 45,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "agb-junior-national-indoor-2027",
+      "name": "Archery GB Junior National Indoor Championships",
+      "host": "Archery GB",
+      "date": "2027-12-05",
+      "venue": "Venue to be confirmed",
+      "town": "Kenilworth",
+      "county": "Warwickshire",
+      "lat": 52.344,
+      "lng": -1.523,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "To be confirmed"
+      ],
+      "status": "",
+      "eligibility": "Juniors only",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-03xktoa7v1r/agb-junior-national-indoor-championships-2027/",
+      "source": "HL Outdoors diary",
+      "notes": "Same weekend as the senior Nationals. Venue not yet confirmed; the drive time assumes Stoneleigh Park, as in 2026.",
+      "driveMins": 45,
+      "added": "2026-12-13"
+    },
+    {
+      "id": "back2back-2027",
+      "name": "Archery GB National Back2Back Competition",
+      "host": "Archery GB",
+      "date": "2027-12-05",
+      "venue": "Venue to be confirmed",
+      "town": "Kenilworth",
+      "county": "Warwickshire",
+      "lat": 52.344,
+      "lng": -1.523,
+      "approxLocation": true,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "To be confirmed"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1zitonfzpf3/archery-gb-national-back2back-competition/",
+      "source": "HL Outdoors diary",
+      "notes": "Knockout format, last archer standing wins. Venue not yet confirmed; the drive time assumes Stoneleigh Park, as in 2026.",
+      "driveMins": 45,
+      "added": "2026-12-13"
     },
     {
       "id": "whitefriars-bowmen-christmas-shoot-2x20-3ds-202712",
