@@ -10,63 +10,9 @@ X-WR-TIMEZONE:Europe/London
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:archers-of-raunds-aor-portsmouth-double-portsmouth-202612@neilfletcher
- .github.io
-DTSTAMP:20261213T190916Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:AoR Portsmouth / Double Portsmouth (Raunds)
-LOCATION:Manor School and Sports College\, NN9 6PA\, Raunds\, Northamptons
- hire
-GEO:52.3441;-0.5296
-DESCRIPTION:Host: Archers of Raunds\nIndoor target\, Winter (indoor season
- )\nRounds: Portsmouth\, Double Portsmouth\nAbout 35 min drive from Northa
- mpton\nDetails and entry: https://www.hl-outdoors.co.uk/event/ses-19ld2v0
- 2lf5/archers-of-raunds-round-portsmouth-double-portsmouth/
-URL:https://www.hl-outdoors.co.uk/event/ses-19ld2v02lf5/archers-of-raunds-
- round-portsmouth-double-portsmouth/
-CATEGORIES:Indoor,Target
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:black-eagle-chocolate-2026@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:The Chocolate Shoot (Souldrop)
-LOCATION:Black Eagle Bowmen woodland course\, MK44 1HJ\, Souldrop\, Bedfor
- dshire
-GEO:52.2505;-0.556
-DESCRIPTION:Host: Black Eagle Bowmen\nOutdoor field\, Winter (indoor seaso
- n)\nRounds: Field\nEligibility: EFAA members only\nAbout 30 min drive fro
- m Northampton\nField archery in the woods. EFAA membership needed.\nDetai
- ls and entry: https://efaafieldarcher.com/shoot-calendar
-URL:https://efaafieldarcher.com/shoot-calendar
-CATEGORIES:Outdoor,Field
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:foxes-worcester-2026@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:The Foxes Worcester (Leicester)
-LOCATION:The Winstanley School\, Braunstone\, Leicester\, Leicestershire
-GEO:52.617;-1.178
-DESCRIPTION:Host: The Foxes\nIndoor target\, Winter (indoor season)\nRound
- s: Worcester\nRecord status: UKRS\nAbout 45 min drive from Northampton\nS
- tage 2 of the Countesthorpe Triple. Stage 3 is the Foresters WA18 in Janu
- ary.\nDetails and entry: https://www.hl-outdoors.co.uk/event/ses-25r9jf5n
- dj6/the-foxes-worcester/
-URL:https://www.hl-outdoors.co.uk/event/ses-25r9jf5ndj6/the-foxes-worceste
- r/
-CATEGORIES:Indoor,Target
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:long-buckby-archery-club-long-buckby-ac-frostbite-202701@neilfletcher.
  github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Long Buckby AC Frostbite Shoot (Daventry)
@@ -86,7 +32,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:clophill-archery-club-12th-clophill-triple-202701@neilfletcher.github.
  io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:12th Clophill Triple (Ampthill)
@@ -103,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aor-48th-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:AoR 48th Annual Indoor Tournament (Raunds)
@@ -123,7 +69,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:warwickshire-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Warwickshire (& Open) Indoor Senior and Junior Championships (Cove
@@ -142,7 +88,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:targetcraft-annual-worcester-2027@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:Targetcraft Annual Worcester (Rothwell)
@@ -163,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:northamptonshire-county-archery-society-ncas-count-202703@neilfletcher
  .github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:NCAS County and Open Indoor Championships (Raunds)
@@ -181,8 +127,26 @@ CATEGORIES:Indoor,Target
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:kettering-angela-bray-clout-202704@neilfletcher.github.io
+DTSTAMP:20261220T191632Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:Angela Bray Memorial Clout (Kettering)
+LOCATION:Kettering Sports Club\, Lake Avenue\, NN15 7JX\, Kettering\, Nort
+ hamptonshire
+GEO:52.408;-0.713
+DESCRIPTION:Host: Kettering Archers\nOutdoor clout\, Summer (outdoor seaso
+ n)\nRounds: WA Clout\nAbout 30 min drive from Northampton\n£10\, entries
+  close 4 April\, by email to the organiser.\nDetails and entry: https://w
+ ww.hl-outdoors.co.uk/event/ses-1j96lj6k9k3/angela-bray-memorial-clout/
+URL:https://www.hl-outdoors.co.uk/event/ses-1j96lj6k9k3/angela-bray-memori
+ al-clout/
+CATEGORIES:Outdoor,Clout
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:emas-clout-champs-202710@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:EMAS Senior and Junior Clout Championships (Kettering)
@@ -200,7 +164,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:agb-national-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20271203
 DTEND;VALUE=DATE:20271205
 SUMMARY:Archery GB National Indoor Championships (Kenilworth)
@@ -220,7 +184,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:agb-junior-national-indoor-2027@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:Archery GB Junior National Indoor Championships (Kenilworth)
@@ -239,7 +203,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:back2back-2027@neilfletcher.github.io
-DTSTAMP:20261213T190916Z
+DTSTAMP:20261220T191632Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:Archery GB National Back2Back Competition (Kenilworth)

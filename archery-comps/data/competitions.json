@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastChecked": "2026-12-13",
+    "lastChecked": "2026-12-20",
     "home": {
       "name": "Northampton",
       "lat": 52.2405,
@@ -58,170 +58,6 @@
   },
   "competitions": [
     {
-      "id": "aca-aca-indoor-tournament-202611",
-      "name": "ACA Indoor Tournament",
-      "host": "ACA",
-      "date": "2026-11-29",
-      "venue": "Maidstone Market",
-      "town": "Maidstone",
-      "county": "Kent",
-      "lat": 51.272,
-      "lng": 0.522,
-      "driveMins": 125,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "Portsmouth"
-      ],
-      "status": "",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-1lt27x1vmu4/aca-indoor-tournament/",
-      "source": "HL Outdoors diary",
-      "added": "2026-11-26",
-      "notes": ""
-    },
-    {
-      "id": "bowbrook-archers-bowbrook-archers-wrs-wa18-202611",
-      "name": "Bowbrook Archers WRS WA18",
-      "host": "Bowbrook Archers",
-      "date": "2026-11-29",
-      "venue": "Bowbrook Archers, Withington",
-      "town": "Shrewsbury",
-      "county": "Shropshire",
-      "lat": 52.72,
-      "lng": -2.62,
-      "driveMins": 110,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "WA 18m"
-      ],
-      "status": "WRS",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-1e8qcs4qbmc/bowbrook-archers-wrs-wa18/",
-      "source": "Brighton Bowmen diary; HL Outdoors diary",
-      "added": "2026-11-26",
-      "notes": ""
-    },
-    {
-      "id": "glen-inaugural-indoor-2026",
-      "name": "Bowmen of Glen Inaugural Indoor",
-      "host": "Bowmen of Glen",
-      "date": "2026-11-29",
-      "venue": "Great Glen (see entry form for the hall)",
-      "town": "Great Glen",
-      "county": "Leicestershire",
-      "lat": 52.577,
-      "lng": -1.033,
-      "driveMins": 40,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "Portsmouth"
-      ],
-      "status": "",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-1b68jy38ldl/bowmen-of-glen-inaugural-indoor-portsmouth/",
-      "source": "Archery GB",
-      "added": "2026-11-26",
-      "notes": "The club's first indoor open. Entry is only via Archery GB: find it under 29 November on the Find a Competition page and use Enter Now."
-    },
-    {
-      "id": "braintree-bowmen-braintree-bowmen-open-portsmouth-202611",
-      "name": "Braintree Bowmen Open Portsmouth",
-      "host": "Braintree Bowmen",
-      "date": "2026-11-29",
-      "venue": "Blake House Craft Centre",
-      "town": "Braintree",
-      "county": "Essex",
-      "lat": 51.878,
-      "lng": 0.523,
-      "driveMins": 95,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "Portsmouth"
-      ],
-      "status": "UKRS",
-      "eligibility": "",
-      "url": "https://buytickets.at/braintreebowmen/2102467",
-      "source": "Brighton Bowmen diary",
-      "added": "2026-11-26",
-      "notes": ""
-    },
-    {
-      "id": "oakwood-bowmen-christmas-friendly-2-x-20-202611",
-      "name": "Christmas Friendly (2 x 20)",
-      "host": "Oakwood Bowmen",
-      "date": "2026-11-29",
-      "venue": "Club ground, see club site",
-      "town": "Suffolk",
-      "county": "Suffolk",
-      "lat": 52.24,
-      "lng": 0.9,
-      "driveMins": 105,
-      "environment": "outdoor",
-      "discipline": "Field",
-      "rounds": [
-        "Field"
-      ],
-      "status": "",
-      "eligibility": "NFAS members only",
-      "url": "http://www.oakwoodbowmen.co.uk/",
-      "source": "Brighton Bowmen diary",
-      "added": "2026-11-26",
-      "notes": "10am start.",
-      "approxLocation": true
-    },
-    {
-      "id": "panther-field-archery-club-efaa-classification-sho-202611",
-      "name": "EFAA Classification Shoot",
-      "host": "Panther Field Archery Club",
-      "date": "2026-11-29",
-      "venue": "Club ground, see club site",
-      "town": "Essex",
-      "county": "Essex",
-      "lat": 51.74,
-      "lng": 0.47,
-      "driveMins": 95,
-      "environment": "outdoor",
-      "discipline": "Field",
-      "rounds": [
-        "International"
-      ],
-      "status": "",
-      "eligibility": "EFAA members only",
-      "url": "https://efaafieldarcher.com/shoot-calendar/",
-      "source": "Brighton Bowmen diary",
-      "added": "2026-11-26",
-      "notes": "",
-      "approxLocation": true
-    },
-    {
-      "id": "agb-national-indoor-2026",
-      "name": "Archery GB National Indoor Championships",
-      "host": "Archery GB",
-      "date": "2026-12-04",
-      "endDate": "2026-12-05",
-      "venue": "T.R.U. Ball Axcel Hall, Stoneleigh Park, CV8 2LZ",
-      "town": "Kenilworth",
-      "county": "Warwickshire",
-      "lat": 52.344,
-      "lng": -1.523,
-      "driveMins": 45,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "WA 18m"
-      ],
-      "status": "WRS",
-      "eligibility": "",
-      "url": "https://archerygb.org/competitions/national-tournaments/national-indoor-championships",
-      "source": "Archery GB",
-      "added": "2026-11-26",
-      "notes": "Entries opened in September via the Archery GB Members' Portal and are likely full. Free parking and a trade show all weekend, worth a visit even if you're not shooting."
-    },
-    {
       "id": "fraternity-of-st-george-royal-windsor-longbow-chri-202612",
       "name": "Royal Windsor Longbow Christmas Pudding Shoot",
       "host": "Fraternity of St George",
@@ -244,30 +80,6 @@
       "source": "Brighton Bowmen diary",
       "added": "2026-11-26",
       "notes": "Longbow event.",
-      "approxLocation": true
-    },
-    {
-      "id": "southampton-archery-club-winter-wand-202612",
-      "name": "Winter Wand",
-      "host": "Southampton Archery Club",
-      "date": "2026-12-05",
-      "venue": "Southampton Archery Club",
-      "town": "Southampton",
-      "county": "Hampshire",
-      "lat": 50.92,
-      "lng": -1.4,
-      "driveMins": 130,
-      "environment": "outdoor",
-      "discipline": "Target",
-      "rounds": [
-        "Wand"
-      ],
-      "status": "",
-      "eligibility": "",
-      "url": "https://www.southamptonarcheryclub.org/competitions/2026",
-      "source": "Brighton Bowmen diary",
-      "added": "2026-11-26",
-      "notes": "",
       "approxLocation": true
     },
     {
@@ -833,6 +645,31 @@
       "notes": ""
     },
     {
+      "id": "herefordshire-christmas-clout-202612",
+      "name": "Herefordshire County Christmas Clout",
+      "host": "Herefordshire Archery Association / Ledbury Archery Club",
+      "date": "2026-12-27",
+      "venue": "Ledbury Archery Club ground, New House Farm, Putley, HR8 2QL",
+      "town": "Ledbury",
+      "county": "Herefordshire",
+      "lat": 52.035,
+      "lng": -2.535,
+      "approxLocation": true,
+      "driveMins": 100,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "Metric Clout",
+        "Double Metric Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1rzx0isplht/herefordshire-county-christmas-clout/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "County shoot, pay on the day (£3 adults). Check with the organiser whether non-county archers can enter. No compound clout."
+    },
+    {
       "id": "herefordshire-long-metric-county-shoot-202612",
       "name": "Herefordshire County Shoot (Long Metric)",
       "host": "Herefordshire Archery Association / Bromyard Bowmen",
@@ -996,6 +833,30 @@
       "notes": ""
     },
     {
+      "id": "deer-park-winter-field-league-202701a",
+      "name": "Winter Field Archery League 2026-27",
+      "host": "Deer Park Archers",
+      "date": "2027-01-09",
+      "venue": "Deer Park Archers Ground, Shurdington Road, GL51 4TU",
+      "town": "Cheltenham",
+      "county": "Gloucestershire",
+      "lat": 51.878,
+      "lng": -2.11,
+      "approxLocation": true,
+      "driveMins": 90,
+      "environment": "outdoor",
+      "discipline": "Field",
+      "rounds": [
+        "12 targets: 6 WA field, 6 3D"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1e1idbgfvi7/winter-field-archery-league-2026-27/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Morning league round, £5, book on Bookwhen by the day before. Open to all abilities."
+    },
+    {
       "id": "clophill-archery-club-12th-clophill-triple-202701",
       "name": "12th Clophill Triple",
       "host": "Clophill Archery Club",
@@ -1041,6 +902,30 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "bowbrook-boreatton-rove-202701",
+      "name": "Boreatton Rove",
+      "host": "Bowbrook Archers",
+      "date": "2027-01-10",
+      "venue": "PGL Boreatton Park, Baschurch",
+      "town": "Shrewsbury",
+      "county": "Shropshire",
+      "lat": 52.795,
+      "lng": -2.863,
+      "approxLocation": true,
+      "driveMins": 125,
+      "environment": "outdoor",
+      "discipline": "Other",
+      "rounds": [
+        "Roving marks"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-02jauzr73sq/boreatton-rove/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Roving marks for traditional wooden bows and arrows, limited to 50 archers. Enter by email; postcode on the listing is SY4 2BA or SY4 2EZ."
     },
     {
       "id": "north-cheshire-bowmen-ncb-wa18m-head-to-head-202701",
@@ -1486,6 +1371,30 @@
       "notes": "Compounds on 3-spot; everyone else can pick single or 3-spot. Foam bosses, AGB cards checked."
     },
     {
+      "id": "deer-park-winter-field-league-202701b",
+      "name": "Winter Field Archery League 2026-27",
+      "host": "Deer Park Archers",
+      "date": "2027-01-23",
+      "venue": "Deer Park Archers Ground, Shurdington Road, GL51 4TU",
+      "town": "Cheltenham",
+      "county": "Gloucestershire",
+      "lat": 51.878,
+      "lng": -2.11,
+      "approxLocation": true,
+      "driveMins": 90,
+      "environment": "outdoor",
+      "discipline": "Field",
+      "rounds": [
+        "12 targets: 6 WA field, 6 3D"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0ytkv98e2rw/winter-field-archery-league-2026-27/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Morning league round, £5, book on Bookwhen by the day before. Open to all abilities."
+    },
+    {
       "id": "clwyd-archers-clwyd-archers-vegas-300-202701",
       "name": "Clwyd Archers Vegas 300",
       "host": "Clwyd Archers",
@@ -1768,6 +1677,30 @@
       "driveMins": 160
     },
     {
+      "id": "panther-bowhunters-marked-3d-202701",
+      "name": "Panther Bowhunters Marked 3D Round",
+      "host": "Panther Bowhunters",
+      "date": "2027-01-31",
+      "venue": "Club ground, see club site",
+      "town": "Chelmsford",
+      "county": "Essex",
+      "lat": 51.74,
+      "lng": 0.47,
+      "approxLocation": true,
+      "driveMins": 95,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "Marked 3D"
+      ],
+      "status": "",
+      "eligibility": "EFAA members only",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-2cgoifvqw1k/panther-bowhunters-marked-3d-round/",
+      "source": "HL Outdoors diary (from the EFAA calendar)",
+      "added": "2026-12-20",
+      "notes": "Entry details not published yet."
+    },
+    {
       "id": "peacock-archers-peacock-archers-wa18-202701",
       "name": "Peacock Archers WA18",
       "host": "Peacock Archers",
@@ -1812,6 +1745,30 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "wfaa-welsh-open-indoor-field-202701",
+      "name": "WFAA Welsh and Open Indoor Championships",
+      "host": "Welsh Field Archery Association",
+      "date": "2027-01-31",
+      "venue": "The Engine House, High Street, Dowlais, CF48 3HA",
+      "town": "Merthyr Tydfil",
+      "county": "Mid Glamorgan",
+      "lat": 51.758,
+      "lng": -3.348,
+      "approxLocation": true,
+      "driveMins": 150,
+      "environment": "indoor",
+      "discipline": "Field",
+      "rounds": [
+        "Indoor field"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-21lgeyvnec2/welsh-field-archery-association-welsh-and-open-indoor-championships-session-1-09/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Two sessions (09:30 and 14:00), £10 adults, £5 juniors. Full details and eligibility at fieldarchery.wales."
     },
     {
       "id": "cheshire-county-bowmen-chester-indoor-individual-a-202702",
@@ -1905,6 +1862,30 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": ""
+    },
+    {
+      "id": "deer-park-winter-field-league-202702",
+      "name": "Winter Field Archery League 2026-27",
+      "host": "Deer Park Archers",
+      "date": "2027-02-06",
+      "venue": "Deer Park Archers Ground, Shurdington Road, GL51 4TU",
+      "town": "Cheltenham",
+      "county": "Gloucestershire",
+      "lat": 51.878,
+      "lng": -2.11,
+      "approxLocation": true,
+      "driveMins": 90,
+      "environment": "outdoor",
+      "discipline": "Field",
+      "rounds": [
+        "12 targets: 6 WA field, 6 3D"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0yz762v31oh/winter-field-archery-league-2026-27/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Morning league round, £5, book on Bookwhen by the day before. Open to all abilities."
     },
     {
       "id": "dearne-valley-36-mixed-202702",
@@ -2591,6 +2572,31 @@
       "notes": "Three sessions."
     },
     {
+      "id": "hingham-bowmen-hingham-bowmen-vegas-202702",
+      "name": "Hingham Bowmen Vegas and Portsmouth Classic",
+      "host": "Hingham Bowmen",
+      "date": "2027-02-27",
+      "endDate": "2027-02-28",
+      "venue": "Hingham Sports Hall",
+      "town": "Hingham",
+      "county": "Norfolk",
+      "lat": 52.58,
+      "lng": 0.99,
+      "driveMins": 115,
+      "environment": "indoor",
+      "discipline": "Target",
+      "rounds": [
+        "Vegas",
+        "Portsmouth"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://norfolkarchery.org.uk/event/hingham-bowmen-vegas",
+      "source": "HL Outdoors diary; Norfolk Archery",
+      "added": "2026-11-26",
+      "notes": "Double American Vegas on the Saturday, Classic Portsmouth on the Sunday. Enter each day separately on TryBooking; expected to fill early."
+    },
+    {
       "id": "harlequin-the-harlequin-indoor-weekend-202702",
       "name": "The Harlequin Indoor Weekend",
       "host": "Harlequin",
@@ -2727,29 +2733,6 @@
       "status": "",
       "eligibility": "",
       "url": "https://www.hl-outdoors.co.uk/event/ses-21wsrzkgxyg/glamorgan-senior-and-junior-indoor-championship-2027-wa-18/",
-      "source": "HL Outdoors diary",
-      "added": "2026-11-26",
-      "notes": ""
-    },
-    {
-      "id": "hingham-bowmen-hingham-bowmen-vegas-202702",
-      "name": "Hingham Bowmen Vegas",
-      "host": "Hingham Bowmen",
-      "date": "2027-02-28",
-      "venue": "Sports Hall, Hingham",
-      "town": "Hingham",
-      "county": "Norfolk",
-      "lat": 52.58,
-      "lng": 0.99,
-      "driveMins": 115,
-      "environment": "indoor",
-      "discipline": "Target",
-      "rounds": [
-        "Vegas"
-      ],
-      "status": "",
-      "eligibility": "",
-      "url": "https://www.hl-outdoors.co.uk/event/ses-270uzl85hdx/hingham-bowmen-vegas/",
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": ""
@@ -3130,6 +3113,32 @@
       "source": "HL Outdoors diary",
       "added": "2026-11-26",
       "notes": "Our county championships."
+    },
+    {
+      "id": "newark-castle-clout-weekend-202703",
+      "name": "Clout Weekend",
+      "host": "Newark Castle Archers",
+      "date": "2027-03-20",
+      "endDate": "2027-03-21",
+      "venue": "Magnus Community Sports Centre, Bowbridge Road, NG24 4BZ",
+      "town": "Newark",
+      "county": "Nottinghamshire",
+      "lat": 53.072,
+      "lng": -0.797,
+      "approxLocation": true,
+      "driveMins": 90,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "Imperial Clout",
+        "Metric Clout"
+      ],
+      "status": "UKRS",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-161beyaxopv/clout-weekend/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Imperial on Saturday, Metric on Sunday. £12, enter by email by 2 March; tassel and record status."
     },
     {
       "id": "march-hare-march-madness-202703",
@@ -3606,6 +3615,30 @@
       "notes": ""
     },
     {
+      "id": "southampton-spring-clout-202704",
+      "name": "Southampton Spring Clout",
+      "host": "Southampton Archery Club",
+      "date": "2027-04-04",
+      "venue": "Hardmoor Sports Ground, Stoneham Lane, SO50 9HT",
+      "town": "Eastleigh",
+      "county": "Hampshire",
+      "lat": 50.952,
+      "lng": -1.379,
+      "approxLocation": true,
+      "driveMins": 125,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "Imperial Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-25v8xhj0z81/southampton-spring-clout/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "£12, entries open 1 January and close 28 March, by email."
+    },
+    {
       "id": "andover-the-saxon-202704",
       "name": "The Saxon",
       "host": "Andover Archers",
@@ -3679,6 +3712,30 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "kettering-angela-bray-clout-202704",
+      "name": "Angela Bray Memorial Clout",
+      "host": "Kettering Archers",
+      "date": "2027-04-11",
+      "venue": "Kettering Sports Club, Lake Avenue, NN15 7JX",
+      "town": "Kettering",
+      "county": "Northamptonshire",
+      "lat": 52.408,
+      "lng": -0.713,
+      "approxLocation": true,
+      "driveMins": 30,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "WA Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1j96lj6k9k3/angela-bray-memorial-clout/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "£10, entries close 4 April, by email to the organiser."
     },
     {
       "id": "castle-bowmen-nfas-shoot-202704",
@@ -4679,6 +4736,31 @@
       "approxLocation": true
     },
     {
+      "id": "agb-british-field-champs-202705",
+      "name": "Archery GB British Field Championships",
+      "host": "Archery GB",
+      "date": "2027-05-22",
+      "endDate": "2027-05-23",
+      "venue": "Overton Black Arrows, Laverstoke, RG28 7NY",
+      "town": "Whitchurch",
+      "county": "Hampshire",
+      "lat": 51.235,
+      "lng": -1.3,
+      "approxLocation": true,
+      "driveMins": 100,
+      "environment": "outdoor",
+      "discipline": "Field",
+      "rounds": [
+        "Field"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-0vfl1eyxuro/british-field-championships/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Entry details not published yet; check Archery GB's competitions pages."
+    },
+    {
       "id": "belvoir-archers-the-3-2-1-shoot-202705",
       "name": "The 3, 2, 1 Shoot",
       "host": "Belvoir Archers",
@@ -4848,6 +4930,31 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "nfas-3d-championships-202705",
+      "name": "NFAS 3D Championships",
+      "host": "NFAS",
+      "date": "2027-05-29",
+      "endDate": "2027-05-30",
+      "venue": "Near Worcester, check with NFAS",
+      "town": "Worcester",
+      "county": "Worcestershire",
+      "lat": 52.192,
+      "lng": -2.22,
+      "approxLocation": true,
+      "driveMins": 90,
+      "environment": "outdoor",
+      "discipline": "3D",
+      "rounds": [
+        "3D"
+      ],
+      "status": "",
+      "eligibility": "NFAS members only",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1qqlsqcf6gh/nfas-3d-championships/",
+      "source": "HL Outdoors diary; NFAS shoot dates",
+      "added": "2026-12-20",
+      "notes": "NFAS hasn't published the 2027 venue yet; HL Outdoors lists it near Worcester."
     },
     {
       "id": "phoenix-bowmen-novice-windsor-202705",
@@ -5318,6 +5425,30 @@
       "notes": ""
     },
     {
+      "id": "coastal-archers-clout-scaa-202706",
+      "name": "Coastal Archers One Way Double Clout (inc. SCAA Clout Championships)",
+      "host": "Coastal Archers",
+      "date": "2027-06-13",
+      "venue": "Red Road Playing Fields, Berrow, TA8 2NL",
+      "town": "Burnham-on-Sea",
+      "county": "Somerset",
+      "lat": 51.268,
+      "lng": -3.01,
+      "approxLocation": true,
+      "driveMins": 155,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "Imperial Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-15nc3x6g8ru/coastal-archers-one-way-double-clout-incorporating-scaa-clout-championships/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "£15, entries open 4 January and close 1 June, by email to tournaments@coastalarchers.co.uk."
+    },
+    {
       "id": "black-arrow-field-archery-club-nfas-40-x-3ds-202706",
       "name": "NFAS 40 x 3Ds",
       "host": "Black Arrow Field Archery Club",
@@ -5751,6 +5882,30 @@
       "approxLocation": true
     },
     {
+      "id": "dwaa-double-wa720-supermarine-202707",
+      "name": "DWAA Double WA720",
+      "host": "Supermarine Bowmen",
+      "date": "2027-07-04",
+      "venue": "Supermarine Sports Club, SN3 4BZ",
+      "town": "Swindon",
+      "county": "Wiltshire",
+      "lat": 51.596,
+      "lng": -1.733,
+      "approxLocation": true,
+      "driveMins": 90,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "Double WA720"
+      ],
+      "status": "WRS",
+      "eligibility": "",
+      "url": "https://www.dwaa.org.uk/event/dwaa-double-wa720-supermarine-bowmen/",
+      "source": "DWAA (Dorset and Wiltshire) site",
+      "added": "2026-12-20",
+      "notes": "Prospectus and entry form linked from the event page."
+    },
+    {
       "id": "harlequin-bowhunters-predator-and-prey-202707",
       "name": "Predator and Prey",
       "host": "Harlequin Bowhunters",
@@ -5894,6 +6049,30 @@
       "added": "2026-11-29",
       "notes": "",
       "approxLocation": true
+    },
+    {
+      "id": "bowbrook-fundraiser-double-wa720-202707",
+      "name": "Bowbrook Fundraiser Series: Double WA720",
+      "host": "Bowbrook Archers",
+      "date": "2027-07-17",
+      "venue": "Bowbrook Archers, Hollowdene, Withington, SY4 4PS",
+      "town": "Shrewsbury",
+      "county": "Shropshire",
+      "lat": 52.72,
+      "lng": -2.62,
+      "approxLocation": true,
+      "driveMins": 110,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "Double WA720"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1porj2l8wgh/bowbrook-fundraiser-series-double-wa720/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "£25, enter on Sport:80 by 14 July."
     },
     {
       "id": "nfas-welsh-3d-championships-202707",
@@ -6041,6 +6220,30 @@
       "approxLocation": true
     },
     {
+      "id": "bowbrook-fundraiser-wa1440-202707",
+      "name": "Bowbrook Fundraiser Series: WA1440",
+      "host": "Bowbrook Archers",
+      "date": "2027-07-31",
+      "venue": "Bowbrook Archers, Hollowdene, Withington, SY4 4PS",
+      "town": "Shrewsbury",
+      "county": "Shropshire",
+      "lat": 52.72,
+      "lng": -2.62,
+      "approxLocation": true,
+      "driveMins": 110,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "WA1440"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-106526l0lw8/bowbrook-fundraiser-series-wa1440/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "£25, enter on Sport:80 by 28 July."
+    },
+    {
       "id": "bowbrook-heritage-202708",
       "name": "Bowbrook Archers Heritage 2027",
       "host": "Bowbrook Archers",
@@ -6111,6 +6314,30 @@
       "added": "2026-11-26",
       "notes": "All styles welcome.",
       "approxLocation": true
+    },
+    {
+      "id": "southampton-summer-clout-202708",
+      "name": "Southampton Summer Clout",
+      "host": "Southampton Archery Club",
+      "date": "2027-08-01",
+      "venue": "Hardmoor Sports Ground, Stoneham Lane, SO50 9HT",
+      "town": "Eastleigh",
+      "county": "Hampshire",
+      "lat": 50.952,
+      "lng": -1.379,
+      "approxLocation": true,
+      "driveMins": 125,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "Imperial Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-1yiox4xzzh6/southampton-summer-clout/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": ""
     },
     {
       "id": "black-and-gold-archers-summer-tournament-202708",
@@ -6688,6 +6915,32 @@
       "approxLocation": true
     },
     {
+      "id": "supermarine-marston-arrow-202709",
+      "name": "The Marston Arrow",
+      "host": "Supermarine Bowmen",
+      "date": "2027-09-05",
+      "venue": "Supermarine Sports Club, SN3 4BZ",
+      "town": "Swindon",
+      "county": "Wiltshire",
+      "lat": 51.596,
+      "lng": -1.733,
+      "approxLocation": true,
+      "driveMins": 90,
+      "environment": "outdoor",
+      "discipline": "Target",
+      "rounds": [
+        "Hereford",
+        "Bristol",
+        "National 50/40/30"
+      ],
+      "status": "UKRS",
+      "eligibility": "",
+      "url": "https://www.dwaa.org.uk/event/the-marston-arrow-supermarine-bowmen/",
+      "source": "DWAA (Dorset and Wiltshire) site",
+      "added": "2026-12-20",
+      "notes": "Hereford and Bristols in the morning, Nationals in the afternoon. Rose awards."
+    },
+    {
       "id": "agb-disability-championships-202709",
       "name": "Disability Championships",
       "host": "Archery GB",
@@ -6997,6 +7250,31 @@
       "approxLocation": true
     },
     {
+      "id": "southampton-autumn-clout-202709",
+      "name": "Southampton Autumn Clout",
+      "host": "Southampton Archery Club",
+      "date": "2027-09-26",
+      "venue": "Hardmoor Sports Ground, Stoneham Lane, SO50 9HT",
+      "town": "Eastleigh",
+      "county": "Hampshire",
+      "lat": 50.952,
+      "lng": -1.379,
+      "approxLocation": true,
+      "driveMins": 125,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "WA Clout",
+        "Metric Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-25eltie2czw/southampton-autumn-clout/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": ""
+    },
+    {
       "id": "pines-park-archers-nfas-40-targets-202710",
       "name": "NFAS 40 Targets",
       "host": "Pines Park Archers",
@@ -7210,6 +7488,30 @@
       "added": "2026-11-26",
       "notes": "All styles welcome.",
       "approxLocation": true
+    },
+    {
+      "id": "agb-national-clout-champs-202710",
+      "name": "Archery GB National Clout Championships",
+      "host": "Archery GB",
+      "date": "2027-10-16",
+      "venue": "York Archery Society",
+      "town": "York",
+      "county": "North Yorkshire",
+      "lat": 53.96,
+      "lng": -1.08,
+      "approxLocation": true,
+      "driveMins": 160,
+      "environment": "outdoor",
+      "discipline": "Clout",
+      "rounds": [
+        "Clout"
+      ],
+      "status": "",
+      "eligibility": "",
+      "url": "https://www.hl-outdoors.co.uk/event/ses-2benany9gpm/national-clout-championships/",
+      "source": "HL Outdoors diary",
+      "added": "2026-12-20",
+      "notes": "Entry details not published yet; check Archery GB's competitions pages."
     },
     {
       "id": "deer-park-archers-wa-3d-202710",
